@@ -93,16 +93,28 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <th>Replacement</th>
     <th>Comments</th>
 </tr>
-<!------------------------------------------------------------------------->
-<!--tr><td class="deptype" colspan=4>Headers</td></tr>
+<tr><td class="deptype" colspan=4>Headers</td></tr>
 <tr>
     <td class="removed"><tt>triangulation/homologicaldata.h</tt><br>
     Removed in Regina&nbsp;7.0</td></td>
     <td><tt>triangulation/dim3/homologicaldata.h</tt></td>
     <td>&nbsp;</td>
-</tr-->
-<!------------------------------------------------------------------------->
+</tr>
+<tr>
+    <td class="removed"><tt>triangulation/generic/*.h</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td>&mdash;</td>
+    <td>Merged into the main headers <tt>triangulation/*.h</tt>.</td>
+</tr>
 <tr><td class="deptype" colspan=4>Classes, Enums and Type Aliases</td></tr>
+<tr>
+    <td class="removed"><tt>BanConstraintBase</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td>&mdash;</td>
+    <td>Instead of deriving from <tt>BanConstraintBase</tt>,
+    ban constraint classes should adhere to the concept
+    <tt>BanConstraint</tt>.</td>
+</tr>
 <tr>
     <td class="first"><tt>Base64SigEncoding</tt></td>
     <td><tt>Base64SigEncoder</tt> and <tt>Base64SigDecoder</tt></td>
@@ -118,6 +130,49 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     do the same job.</td>
 </tr>
 <tr>
+    <td class="removed"><tt>DiscSetSurface</tt>, <tt>DiscSetTet</tt>
+        <tt>DiscSetSurfaceDataImpl&lt;...&gt;</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td>&mdash;</td>
+    <td>Merged into <tt>DiscSetSurfaceData&lt;...&gt;</tt>
+        and <tt>DiscSetTetData&lt;...&gt;</tt>.</td>
+</tr>
+<tr>
+    <td class="removed"><tt>DiscSpecIterator&lt;...&gt;</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td><tt>DiscSetSurfaceData&lt;...&gt;::DiscIterator</tt></td>
+    <td>&nbsp;</td>
+</tr>
+<tr>
+    <td class="removed"><tt>Laurent2&lt;T&gt;</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td><tt>Laurent&lt;T, 2&gt;</tt></td>
+    <td>Mostly the new class is a drop-in replacement, but some constructors
+    and member routines have changed; see below for details.</td>
+</tr>
+<tr>
+    <td class="removed"><tt>LightweightSequence&lt;T&gt;::SubsequenceCompareFirst</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td>&mdash;</td>
+    <td>Use a lambda instead.</td>
+</tr>
+<tr>
+    <td class="removed"><tt>LPConstraintBase</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td>&mdash;</td>
+    <td>Instead of deriving from <tt>LPConstraintBase</tt>,
+    constraint classes should adhere to the concepts
+    <tt>LPSurfaceConstraint</tt> and/or <tt>LPStructureConstraint</tt>.</td>
+</tr>
+<tr>
+    <td class="removed"><tt>LPConstraintSubspace</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td>&mdash;</td>
+    <td>Instead of deriving from <tt>LPConstraintSubspace</tt>,
+    constraint classes should adhere to the concepts
+    <tt>LPSurfaceSubspace</tt> and/or <tt>LPStructureSubspace</tt>.</td>
+</tr>
+<tr>
     <td class="first"><tt>Packet::ChangeEventSpan</tt><br>
     <tt>PacketData&lt;T&gt;::ChangeEventSpan</tt></td>
     <td><tt>Packet::PacketChangeSpan</tt><br>
@@ -125,7 +180,14 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td>&nbsp;</td>
 </tr>
 <tr>
-    <td class="first"><tt>Triangle&lt;3&gt;::Type</tt></td>
+    <td class="removed"><tt>OutputBase</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td>&mdash;</td>
+    <td>Not required with the new Regina&nbsp;8.0 API and C++20 standard.</td>
+</tr>
+<tr>
+    <td class="removed"><tt>Triangle&lt;3&gt;::Type</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>TriangleType</tt></td>
     <td>This is now a global type, since it is now used with triangulations
     of all dimensions.  The enumeration values have also been
@@ -133,10 +195,15 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     enumerations.</td>
 </tr>
 <tr>
-    <td class="first"><tt>Vertex&lt;3&gt;::LinkType</tt></td>
-    <td><tt>Vertex&lt;3&gt;::Link</tt></td>
-    <td>The enumeration values have also been renamed&mdash;see the
-    discussion above regarding general changes to enumerations.</td>
+    <td class="removed"><tt>Vertex&lt;3&gt;::Link</tt>,
+        <tt>Vertex&lt;3&gt;::LinkType</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td>&mdash;</td>
+    <td>You can access this information via member functions
+        <tt>Vertex&lt;3&gt;::isIdeal()</tt>,
+        <tt>Vertex&lt;3&gt;::isStandard()</tt>,
+        <tt>Vertex&lt;3&gt;::linkEulerChar()</tt>,
+        <tt>Vertex&lt;3&gt;::isLinkOrientable()</tt>, etc.</td>
 </tr>
 <!------------------------------------------------------------------------->
 <tr><td class="deptype" colspan=4>Class Constructors</td></tr>
@@ -429,9 +496,26 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
 <!------------------------------------------------------------------------->
 <tr><td class="deptype" colspan=4>Global Routines</td></tr>
 <tr>
+    <td class="removed"><tt>regina::columnEchelonForm()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td><tt>Matrix::makeColumnHermiteCoB()</tt> combined with
+        <tt>Matrix::copyRows()</tt></td>
+    <td>If you were using this to compute inverses of integer matrices,
+        see also <tt>Matrix::inverse().</td>
+</tr>
+<tr>
     <td class="first"><tt>regina::gcd()</tt><br><tt>regina::lcm()</tt></td>
     <td><tt>std::gcd()</tt><br><tt>std::lcm()</tt></td>
     <td>GCD and LCM are now offered as part of the C++17 standard.</td>
+</tr>
+<tr>
+    <td class="removed"><tt>regina::rowBasis()</tt>
+        <tt>regina::rowBasisAndOrthComp()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td><tt>Matrix::makeRowBasis()</tt>, <tt>Matrix::rowBasis()</tt>,
+        <tt>Matrix::rowBasisAndOrthComp()</tt></td>
+    <td>The new functions behave differently; see the documentation for
+    details.</td>
 </tr>
 <tr>
     <td class="first"><tt>regina::simpler()</tt></td>
@@ -440,6 +524,13 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     This change is like replacing a strict less-than operator
     <tt>a&nbsp;&lt;&nbsp;b</tt> with a spaceship operator
     <tt>a&nbsp;&lt;=&gt;&nbsp;b</tt>.</td>
+</tr>
+<tr>
+    <td class="removed"><tt>regina::torsionAutInverse()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td>&mdash;</td>
+    <td>This is now a private implementation detail within
+    <tt>MarkedAbelianGroup</tt>.</td>
 </tr>
 <!------------------------------------------------------------------------->
 <tr><td class="deptype" colspan=4>Class Constants</td></tr>
