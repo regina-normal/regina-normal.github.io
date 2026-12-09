@@ -95,12 +95,6 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
 </tr>
 <tr><td class="deptype" colspan=4>Headers</td></tr>
 <tr>
-    <td class="removed"><tt>triangulation/homologicaldata.h</tt><br>
-    Removed in Regina&nbsp;7.0</td></td>
-    <td><tt>triangulation/dim3/homologicaldata.h</tt></td>
-    <td>&nbsp;</td>
-</tr>
-<tr>
     <td class="removed"><tt>triangulation/generic/*.h</tt><br>
     Removed in Regina&nbsp;8.0</td>
     <td>&mdash;</td>
@@ -116,7 +110,8 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <tt>BanConstraint</tt>.</td>
 </tr>
 <tr>
-    <td class="first"><tt>Base64SigEncoding</tt></td>
+    <td class="removed"><tt>Base64SigEncoding</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>Base64SigEncoder</tt> and <tt>Base64SigDecoder</tt></td>
     <td>The new classes carry state and have better error handling; however,
     this also means that this is not just a rename&mdash;if you were using
@@ -124,14 +119,17 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     interface has changed with the new classes.</td>
 </tr>
 <tr>
-    <td class="first"><tt>DegreeLessThan, DegreeGreaterThan</tt></td>
+    <td class="removed"><tt>DegreeLessThan</tt><br>
+    <tt>DegreeGreaterThan</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td>C++ lambda</td>
     <td>These classes were trivial, and nowadays a one-line lambda can
     do the same job.</td>
 </tr>
 <tr>
-    <td class="removed"><tt>DiscSetSurface</tt>, <tt>DiscSetTet</tt>
-        <tt>DiscSetSurfaceDataImpl&lt;...&gt;</tt><br>
+    <td class="removed"><tt>DiscSetSurface</tt><br>
+    <tt>DiscSetTet</tt><br>
+    <tt>DiscSetSurfaceDataImpl&lt;...&gt;</tt><br>
     Removed in Regina&nbsp;8.0</td>
     <td>&mdash;</td>
     <td>Merged into <tt>DiscSetSurfaceData&lt;...&gt;</tt>
@@ -173,8 +171,9 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <tt>LPSurfaceSubspace</tt> and/or <tt>LPStructureSubspace</tt>.</td>
 </tr>
 <tr>
-    <td class="first"><tt>Packet::ChangeEventSpan</tt><br>
-    <tt>PacketData&lt;T&gt;::ChangeEventSpan</tt></td>
+    <td class="removed"><tt>Packet::ChangeEventSpan</tt><br>
+    <tt>PacketData&lt;T&gt;::ChangeEventSpan</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>Packet::PacketChangeSpan</tt><br>
     <tt>PacketData&lt;T&gt;::PacketChangeSpan</tt></td>
     <td>&nbsp;</td>
@@ -195,8 +194,8 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     enumerations.</td>
 </tr>
 <tr>
-    <td class="removed"><tt>Vertex&lt;3&gt;::Link</tt>,
-        <tt>Vertex&lt;3&gt;::LinkType</tt><br>
+    <td class="removed"><tt>Vertex&lt;3&gt;::Link</tt><br>
+    <tt>Vertex&lt;3&gt;::LinkType</tt><br>
     Removed in Regina&nbsp;8.0</td>
     <td>&mdash;</td>
     <td>You can access this information via member functions
@@ -258,8 +257,9 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td>&nbsp;</td>
 </tr>
 <tr>
-    <td class="first"><tt>GroupPresentation::intelligentNielsen()</tt><br>
-    <tt>GroupPresentation::intelligentSimplify()</tt></td>
+    <td class="removed"><tt>GroupPresentation::intelligentNielsen()</tt><br>
+    <tt>GroupPresentation::intelligentSimplify()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>GroupPresentation::nielsen()</tt><br>
     <tt>GroupPresentation::simplify()</tt></td>
     <td>&nbsp;</td>
@@ -273,8 +273,9 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     was always a possibility, even before the renaming).</td>
 </tr>
 <tr>
-    <td class="first"><tt>HomGroupPresentation::intelligentNielsen()</tt><br>
-    <tt>HomGroupPresentation::intelligentSimplify()</tt></td>
+    <td class="removed"><tt>HomGroupPresentation::intelligentNielsen()</tt><br>
+    <tt>HomGroupPresentation::intelligentSimplify()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>HomGroupPresentation::nielsen()</tt><br>
     <tt>HomGroupPresentation::simplify()</tt></td>
     <td>&nbsp;</td>
@@ -312,7 +313,8 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     since signatures now support multiple-component links also.</td>
 </tr>
 <tr>
-    <td class="first"><tt>Link::intelligentSimplify()</tt></td>
+    <td class="removed"><tt>Link::intelligentSimplify()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>Link::simplify()</tt></td>
     <td>&nbsp;</td>
 </tr>
@@ -432,8 +434,9 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     since it matches the terminology used in the graphical user interface.</td>
 </tr>
 <tr>
-    <td class="first"><tt>Triangulation&lt;3&gt;::intelligentSimplify()</tt><br>
-    <tt>Triangulation&lt;4&gt;::intelligentSimplify()</tt></td>
+    <td class="removed"><tt>Triangulation&lt;3&gt;::intelligentSimplify()</tt><br>
+    <tt>Triangulation&lt;4&gt;::intelligentSimplify()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>Triangulation&lt;3&gt;::simplify()</tt><br>
     <tt>Triangulation&lt;4&gt;::simplify()</tt></td>
     <td>&nbsp;</td>
@@ -504,21 +507,24 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
         see also <tt>Matrix::inverse().</td>
 </tr>
 <tr>
-    <td class="first"><tt>regina::gcd()</tt><br><tt>regina::lcm()</tt></td>
+    <td class="removed"><tt>regina::gcd()</tt><br><tt>regina::lcm()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>std::gcd()</tt><br><tt>std::lcm()</tt></td>
     <td>GCD and LCM are now offered as part of the C++17 standard.</td>
 </tr>
 <tr>
-    <td class="removed"><tt>regina::rowBasis()</tt>
-        <tt>regina::rowBasisAndOrthComp()</tt><br>
+    <td class="removed"><tt>regina::rowBasis()</tt><br>
+    <tt>regina::rowBasisAndOrthComp()</tt><br>
     Removed in Regina&nbsp;8.0</td>
-    <td><tt>Matrix::makeRowBasis()</tt>, <tt>Matrix::rowBasis()</tt>,
-        <tt>Matrix::rowBasisAndOrthComp()</tt></td>
+    <td><tt>Matrix::makeRowBasis()</tt><br>
+    <tt>Matrix::rowBasis()</tt><br>
+    <tt>Matrix::rowBasisAndOrthComp()</tt></td>
     <td>The new functions behave differently; see the documentation for
     details.</td>
 </tr>
 <tr>
-    <td class="first"><tt>regina::simpler()</tt></td>
+    <td class="removed"><tt>regina::simpler()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>regina::simplerThreeWay()</tt></td>
     <td>These functions compare 2&times;2 matrices, or pairs of matrices.
     This change is like replacing a strict less-than operator
@@ -569,7 +575,8 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
 <!------------------------------------------------------------------------->
 <tr><td class="deptype" colspan=4>Macros</td></tr>
 <tr>
-    <td class="first"><tt>ENABLE_MEMBER_FOR_REGINA_INTEGER</tt></td>
+    <td class="removed"><tt>ENABLE_MEMBER_FOR_REGINA_INTEGER</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>static_assert(&hellip;)</tt></td>
     <td>The suggested alternative (which is what Regina does now) is to use a
     <tt>static_assert</tt> to ensure that the member function in question is
