@@ -55,8 +55,9 @@ as <tt>(NormalAlg::TODO&nbsp;|&nbsp;NormalAlg::TODO)</tt>, and let the
 compiler work out the type.</li>
 <li>Elementary moves on triangulations (e.g., Pachner moves)
 and links (e.g., Reidemeister moves) have been overhauled.  The old function
-form <tt>moveName(&hellip;, check, perform)</tt> is deprecated.  To perform a
-move, you should now call <tt>moveName(&hellip;)</tt> without the
+forms <tt>moveName(&hellip;, check, perform)</tt>
+<b>were removed in Regina&nbsp;8.0</b>.
+To perform a move, you should now call <tt>moveName(&hellip;)</tt> without the
 check/perform arguments (the check is now mandatory).
 To do a read-only check on whether the move is
 allowed, use the new function form <tt>hasMoveName(&hellip;)</tt>.  There is
@@ -171,6 +172,12 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <tt>LPSurfaceSubspace</tt> and/or <tt>LPStructureSubspace</tt>.</td>
 </tr>
 <tr>
+    <td class="removed"><tt>LPData&lt;Constraint, IntType&gt;</tt><br>
+    Parameters reordered in Regina&nbsp;8.0</td>
+    <td><tt>LPData&lt;IntType, Constraint&gt;</tt></td>
+    <td>&nbsp;</td>
+</tr>
+<tr>
     <td class="removed"><tt>Packet::ChangeEventSpan</tt><br>
     <tt>PacketData&lt;T&gt;::ChangeEventSpan</tt><br>
     Removed in Regina&nbsp;8.0</td>
@@ -183,6 +190,18 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     Removed in Regina&nbsp;8.0</td>
     <td>&mdash;</td>
     <td>Not required with the new Regina&nbsp;8.0 API and C++20 standard.</td>
+</tr>
+<tr>
+    <td class="removed"><tt>TreeTraversal&lt;Constraint, BanConstraint, IntType&gt;</tt><br>
+    <tt>TreeEnumeration&lt;Constraint, BanConstraint, IntType&gt;</tt><br>
+    <tt>TreeSingleSoln&lt;Constraint, BanConstraint, IntType&gt;</tt><br>
+    <tt>TautEnumeration&lt;Constraint, BanConstraint, IntType&gt;</tt><br>
+    Parameters reordered in Regina&nbsp;8.0</td>
+    <td><tt>TreeTraversal&lt;IntType, Constraint, BanConstraint&gt;</tt><br>
+    <tt>TreeEnumeration&lt;IntType, Constraint, BanConstraint&gt;</tt><br>
+    <tt>TreeSingleSoln&lt;IntType, Constraint, BanConstraint&gt;</tt><br>
+    <tt>TautEnumeration&lt;IntType, Constraint, BanConstraint&gt;</tt></td>
+    <td>&nbsp;</td>
 </tr>
 <tr>
     <td class="removed"><tt>Triangle&lt;3&gt;::Type</tt><br>
@@ -207,19 +226,23 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
 <!------------------------------------------------------------------------->
 <tr><td class="deptype" colspan=4>Class Constructors</td></tr>
 <tr>
-    <td class="first"><tt>Laurent&lt;T&gt;(int exponent)</tt><br>
-    <tt>Laurent2&lt;T&gt;(int xExp, int yExp)</tt></td>
-    <td><tt>Laurent&lt;T&gt;::initExp(int exponent)</tt><br>
-    <tt>Laurent2&lt;T&gt;::initExp(int xExp, int yExp)</tt></td>
-    <td>This is deprecated because it was not clear to the casual reader
+    <td class="removed"><tt>Laurent&lt;T&gt;(exponent)</tt><br>
+    <tt>Laurent2&lt;T&gt;(xExp, yExp)</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td><tt>Laurent&lt;T&gt;::initExp(exponent)</tt><br>
+    <tt>Laurent&lt;T&gt;::monomial(exponent)</tt><br>
+    <tt>Laurent&lt;T, 2&gt;::initExp(xExp, yExp)</tt><br>
+    <tt>Laurent&lt;T, 2&gt;::monomial(xExp, yExp)</tt></td>
+    <td>These were rewritten because it was not clear to the casual reader
     whether (for example) <tt>Laurent&lt;T&gt;(k)</tt>
-    creates the term <tt>x^k</tt> or the constant <tt>k</tt>.</td>
+    created the term <tt>x^k</tt> or the constant <tt>k</tt>.</td>
 </tr>
 <tr>
-    <td class="first"><tt>Polynomial&lt;T&gt;(int degree)</tt></td>
-    <td><tt>Polynomial&lt;T&gt;::initExp(int degree)</tt></td>
-    <td>This is deprecated because it was not clear to the casual reader
-    whether <tt>Polynomial(k)</tt> creates the term <tt>x^k</tt> or the
+    <td class="removed"><tt>Polynomial&lt;T&gt;(degree)</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td><tt>Polynomial&lt;T&gt;::initExp(degree)</tt></td>
+    <td>This was rewritten because it was not clear to the casual reader
+    whether <tt>Polynomial(k)</tt> created the term <tt>x^k</tt> or the
     constant <tt>k</tt>.</td>
 </tr>
 <tr>
@@ -235,6 +258,41 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td><tt>BoolSet::clear()</tt></td>
     <td>This rename was to avoid confusion with the more common pattern where
     <tt>empty()</tt> is a read-only query, not a destructive action.</td>
+</tr>
+<tr>
+    <td class="removed"><tt>CensusDB::lookup()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td><tt>CensusDB::lookupKey&lt;...&gt;()</tt></td>
+    <td>The generation of isomorphism signature must be passed as a
+    template parameter.  This makes transparent the fact that the user needs
+    to know how topological objects are stored in the database.</td>
+</tr>
+<tr>
+    <td class="removed"><tt>DiscSetTetData::nDiscs()</tt><br>
+    <tt>DiscSetSurfaceData::nDiscs()</tt><br>
+    <tt>DiscSetSurfaceData::nTets()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td><tt>DiscSetTetData::countDiscs()</tt><br>
+    <tt>DiscSetSurfaceData::countDiscs()</tt><br>
+    <tt>DiscSetSurfaceData::countTetrahedra()</tt></td>
+    <td>&nbsp;</td>
+</tr>
+<tr>
+    <td class="removed"><tt>DiscSetSurfaceData::tetDiscs()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td><tt>DiscSetSurfaceData::data()</tt></td>
+    <td>Access individual discs via <tt>data()</tt> instead.</td>
+</tr>
+<tr>
+    <td class="removed"><tt>DiscSpecIterator&lt;...&gt;::init()</tt><br>
+    <tt>DiscSpecIterator&lt;...&gt;::done()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td><tt>DiscSetSurfaceData&lt;...&gt;::DiscIterator</tt> assignment
+        operator<br>
+    <tt>DiscSetSurfaceData&lt;...&gt;::DiscIterator</tt> boolean operator</td>
+    <td>The boolean operator negates the old <tt>done()</tt>.  That is,
+        the new <tt>if (it)</tt> is equivalent to the old
+        <tt>if (! it.done())</tt>.</td>
 </tr>
 <tr>
     <td class="removed"><tt>Example&lt;3&gt;::cuspedGenusTwoTorus()</tt><br>
@@ -254,12 +312,14 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td>&nbsp;</td>
 </tr>
 <tr>
-    <td class="first"><tt>FacetPairing&lt;dim&gt;::toTextRep()</tt></td>
+    <td class="removed"><tt>FacetPairing&lt;dim&gt;::toTextRep()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>FacetPairing&lt;dim&gt;::textRep()</tt></td>
     <td>&nbsp;</td>
 </tr>
 <tr>
-    <td class="first"><tt>FacetPairing&lt;3&gt;::followChain(size_t&amp;, ...)</tt></td>
+    <td class="removed"><tt>FacetPairing&lt;3&gt;::followChain(size_t&amp;, ...)</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>FacetPairing&lt;3&gt;::followChain(ssize_t&amp;, ...)</tt></td>
     <td>&nbsp;</td>
 </tr>
@@ -288,19 +348,41 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td>&nbsp;</td>
 </tr>
 <tr>
-    <td class="first"><tt>Isomorphism&lt;dim&gt;::apply()</tt><br>
-    <tt>Isomorphism&lt;dim&gt;::applyInPlace()</tt></td>
+    <td class="removed"><tt>Isomorphism&lt;dim&gt;::apply()</tt><br>
+    <tt>Isomorphism&lt;dim&gt;::applyInPlace()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>iso(tri)</tt><br><tt>tri&nbsp;=&nbsp;iso(tri)</tt></td>
     <td>&nbsp;</td>
 </tr>
 <tr>
-    <td class="first"><tt>Laurent&lt;T&gt;::init(int exponent)</tt><br>
-    <tt>Laurent2&lt;T&gt;::init(int xExp, int yExp)</tt></td>
-    <td><tt>Laurent&lt;T&gt;::initExp(int exponent)</tt><br>
-    <tt>Laurent2&lt;T&gt;::initExp(int xExp, int yExp)</tt></td>
-    <td>This rename is to make it clear that (for example)
+    <td class="removed"><tt>Laurent2&lt;T&gt;(polynomial, xShift, yShift)</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td><tt>Laurent&lt;T, 2&gt;::shift()</tt><br>
+    <tt>Laurent&lt;T, 2&gt;::shifted()</tt></td>
+    <td>&nbsp;</td>
+</tr>
+<tr>
+    <td class="removed"><tt>Laurent&lt;T&gt;::init(exponent)</tt><br>
+    <tt>Laurent2&lt;T&gt;::init(xExp, yExp)</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td><tt>Laurent&lt;T&gt;::initExp(exponent)</tt><br>
+    <tt>Laurent&lt;T, 2&gt;::initExp(xExp, yExp)</tt></td>
+    <td>These were renamed to make it clear that (for example)
     <tt>Laurent&lt;T&gt;::init(k)</tt>
-    initialises to <tt>x^k</tt> and not the just constant <tt>k</tt>.</td>
+    initialises to <tt>x^k</tt> and not just the integer constant
+    <tt>k</tt>.</td>
+</tr>
+<tr>
+    <td class="removed"><tt>Laurent&lt;T&gt;::init(minExp, begin, end)</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td><tt>Laurent&lt;T&gt;(minExp, begin, end)</tt></td>
+    <td>&nbsp;</td>
+</tr>
+<tr>
+    <td class="removed"><tt>Link</tt>, local moves<br>
+    Old-style functions removed in Regina&nbsp;8.0</td>
+    <td>New-style functions added in Regina&nbsp;7.4</td>
+    <td>See the discussion on elementary moves at the top of this page.</td>
 </tr>
 <tr>
     <td class="first"><tt>Link::bracket(Algorithm, ProgressTracker*)</tt></td>
@@ -309,7 +391,8 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     and defaults to 1.</td>
 </tr>
 <tr>
-    <td class="first"><tt>Link::dumpConstruction()</tt></td>
+    <td class="removed"><tt>Link::dumpConstruction()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>Link::source()</tt></td>
     <td>The new function also takes an optional programming language argument.</td>
 </tr>
@@ -338,10 +421,45 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     since signatures now support multiple-component links also.</td>
 </tr>
 <tr>
+    <td class="removed"><tt>LPConstraint...::constrain()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td><tt>LPConstraint...::constraints[]</tt></td>
+    <td>This is now incorporated into a new class constant array.</td>
+</tr>
+<tr>
+    <td class="removed"><tt>LPData&lt;...&gt;::extractSolution()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td><tt>LPData&lt;...&gt;::extractSurfaceSolution()</tt><br>
+    <tt>LPData&lt;...&gt;::extractStrictSolution()</tt><br>
+    <tt>LPData&lt;...&gt;::extractTautSolution()</tt></td>
+    <td>&nbsp;</td>
+</tr>
+<tr>
+    <td class="removed"><tt>LPInitialTableaux&lt;...&gt; copy assignment</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td>Copy/move construction, or move assignment</td>
+    <td>&nbsp;</td>
+</tr>
+<tr>
     <td class="first"><tt>Matrix&lt;T&gt;::initialise()</tt></td>
     <td><tt>Matrix&lt;T&gt;::fill()</tt></td>
     <td>The rename clarifies that this routine has nothing to do with
     initialised vs uninitialised matrices.</td>
+</tr>
+<tr>
+    <td class="removed"><tt>Matrix&lt;T&gt;::initialised()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td><tt>&mdash;</tt></td>
+    <td>This class now formally supports empty matrices, and so the notion of
+    initialised vs uninitialised matrices is no longer meaningful.</td>
+</tr>
+<tr>
+    <td class="removed"><tt>Matrix&lt;T&gt;::rowEchelonForm()</tt><br>
+    <tt>Matrix&lt;T&gt;::columnEchelonForm()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td><tt>Matrix&lt;T&gt;::makeRowHermite()</tt><br>
+    <tt>Matrix&lt;T&gt;::makeColumnHermite()</tt></td>
+    <td>&nbsp;</td>
 </tr>
 <tr>
     <td class="removed"><tt>ModelLinkGraph::isValid()</tt><br>
@@ -383,10 +501,24 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     a new <tt>cachedConjugate()</tt> routine for this instead.</td>
 </tr>
 <tr>
-    <td class="first"><tt>Polynomial&lt;T&gt;::init(int degree)</tt></td>
-    <td><tt>Polynomial&lt;T&gt;::initExp(int degree)</tt></td>
-    <td>This rename is to make it clear that <tt>init(k)</tt>
-    initialises to <tt>x^k</tt> and not the just constant <tt>k</tt>.</td>
+    <td class="removed"><tt>Polynomial&lt;T&gt;::init(degree)</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td><tt>Polynomial&lt;T&gt;::initExp(degree)</tt></td>
+    <td>This was renamed to make it clear that <tt>init(k)</tt>
+    initialises to <tt>x^k</tt> and not just the integer constant
+    <tt>k</tt>.</td>
+</tr>
+<tr>
+    <td class="removed"><tt>Polynomial&lt;T&gt;::init(begin, end)</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td><tt>Polynomial&lt;T&gt;(begin, end)</tt></td>
+    <td>&nbsp;</td>
+</tr>
+<tr>
+    <td class="removed"><tt>Tangle</tt>, local moves<br>
+    Old-style functions removed in Regina&nbsp;8.0</td>
+    <td>New-style functions added in Regina&nbsp;7.4</td>
+    <td>See the discussion on elementary moves at the top of this page.</td>
 </tr>
 <tr>
     <td class="first"><tt>TreeBag::subtype()</tt></td>
@@ -400,10 +532,11 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     not an <tt>int</tt>.</td>
 </tr>
 <tr>
-    <td class="first"><tt>Triangle&lt;3&gt;::type()</tt><br>
+    <td class="removed"><tt>Triangle&lt;3&gt;::type()</tt><br>
     <tt>Triangle&lt;3&gt;::subtype()</tt><br>
     <tt>Triangle&lt;3&gt;::isMobiusBand()</tt><br>
-    <tt>Triangle&lt;3&gt;::isCone()</tt></td>
+    <tt>Triangle&lt;3&gt;::isCone()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>Triangle&lt;3&gt;::triangleType()</tt><br>
     <tt>Triangle&lt;3&gt;::triangleSubtype()</tt><br>
     <tt>Triangle&lt;3&gt;::formsMobiusBand()</tt><br>
@@ -412,13 +545,20 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     triangulations of any dimension &ge;&nbsp;3.</td>
 </tr>
 <tr>
+    <td class="removed"><tt>Triangulation&lt;dim&gt;</tt>, local moves<br>
+    Old-style functions removed in Regina&nbsp;8.0</td>
+    <td>New-style functions added in Regina&nbsp;7.4</td>
+    <td>See the discussion on elementary moves at the top of this page.</td>
+</tr>
+<tr>
     <td class="removed"><tt>Triangulation&lt;dim&gt;::barycentricSubdivision()</tt><br>
     Removed in Regina&nbsp;8.0</td>
     <td><tt>Triangulation&lt;dim&gt;::subdivide()</tt></td>
     <td>&nbsp;</td>
 </tr>
 <tr>
-    <td class="first"><tt>Triangulation&lt;dim&gt;::dumpConstruction()</tt></td>
+    <td class="removed"><tt>Triangulation&lt;dim&gt;::dumpConstruction()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>Triangulation&lt;dim&gt;::source()</tt></td>
     <td>The new function also takes an optional programming language argument.</td>
 </tr>
@@ -461,7 +601,8 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     name has been changed to avoid any misinterpretation.</td>
 </tr>
 <tr>
-    <td class="first"><tt>Triangulation&lt;dim&gt;::makeDoubleCover()</tt></td>
+    <td class="removed"><tt>Triangulation&lt;dim&gt;::makeDoubleCover()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>Triangulation&lt;dim&gt;::doubleCover()</tt></td>
     <td>The new function also returns the double cover as a new triangulation,
     instead of modifying the current triangulation.</td>
@@ -511,6 +652,25 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td>See also the general discussion above regarding the overhaul of how
     elementary moves work in Regina.</td>
 </tr>
+<tr>
+    <td class="removed"><tt>TypeTrie::dominates(vector, length)</tt><br>
+    <tt>TypeTrie::insert(vector, length)</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td><tt>TypeTrie::dominates(begin, end)</tt><br>
+    <tt>TypeTrie::insert(begin, end)</tt></td>
+    <td>In C++, you now pass type vectors using iterator pairs (not a
+    C-style array and length).</td>
+</tr>
+<tr>
+    <td class="removed"><tt>Vertex&lt;3&gt;::linkType()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td>&mdash;</td>
+    <td>You can access this information via member functions
+        <tt>Vertex&lt;3&gt;::isIdeal()</tt>,
+        <tt>Vertex&lt;3&gt;::isStandard()</tt>,
+        <tt>Vertex&lt;3&gt;::linkEulerChar()</tt>,
+        <tt>Vertex&lt;3&gt;::isLinkOrientable()</tt>, etc.</td>
+</tr>
 <!------------------------------------------------------------------------->
 <tr><td class="deptype" colspan=4>Global Routines</td></tr>
 <tr>
@@ -556,10 +716,16 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
 <!------------------------------------------------------------------------->
 <tr><td class="deptype" colspan=4>Class Constants</td></tr>
 <tr>
+    <td class="removed"><tt>LPConstraint...::nConstraints</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td><tt>LPConstraint...::constraints[]</tt></td>
+    <td>This is now incorporated into a new class constant array.</td>
+</tr>
+<tr>
     <td class="removed"><tt>Perm&lt;n&gt;::nPerms_1</tt><br>
     Removed in Regina&nbsp;8.0</td>
     <td><tt>Perm&lt;n-1&gt;::nPerms</tt></td>
-    <td>This deprecates old class constants such as
+    <td>This removes old class constants such as
     <tt>Perm&lt;4&gt;::nPerms_1</tt>.</td>
 </tr>
 <tr>
@@ -570,7 +736,7 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     Removed in Regina&nbsp;8.0</td>
     <td><tt>Perm&lt;n&gt;::extend(Perm&lt;k&gt;::Sn[i])</tt><br>
     <tt>Perm&lt;n&gt;::extend(Perm&lt;k&gt;::orderedSn[i])</tt></td>
-    <td>This deprecates old class constants such as
+    <td>This removes old class constants such as
     <tt>Perm&lt;7&gt;::S5</tt> or
     <tt>Perm&lt;4&gt;::orderedS3</tt>.</td>
 </tr>
@@ -578,7 +744,7 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td class="removed"><tt>Perm&lt;n&gt;::Sn_1[i]</tt><br>
     Removed in Regina&nbsp;8.0</td>
     <td><tt>Perm&lt;n&gt;::extend(Perm&lt;n-1&gt;::Sn[i])</tt></td>
-    <td>This deprecates old class constants such as
+    <td>This removes old class constants such as
     <tt>Perm&lt;4&gt;::Sn_1</tt>.</td>
 </tr>
 <!------------------------------------------------------------------------->
