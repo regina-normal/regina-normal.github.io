@@ -156,6 +156,12 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td>Use a lambda instead.</td>
 </tr>
 <tr>
+    <td class="removed"><tt>ListView&lt;...&gt;</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td>View types from the C++20 <tt>std::ranges</tt> library</td>
+    <td>&nbsp;</td>
+</tr>
+<tr>
     <td class="removed"><tt>LPConstraintBase</tt><br>
     Removed in Regina&nbsp;8.0</td>
     <td>&mdash;</td>
@@ -192,6 +198,24 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td>Not required with the new Regina&nbsp;8.0 API and C++20 standard.</td>
 </tr>
 <tr>
+    <td class="removed"><tt>PermSubSn&lt;n, m&gt;</tt><br>
+    Removed from Python in Regina&nbsp;8.0</td>
+    <td><tt>Perm&lt;n&gt;::extend(Perm&lt;m&gt;::Sn[i])</tt></td>
+    <td>The class <tt>PermSubSn</tt> is an internal implementation detail.</td>
+</tr>
+<tr>
+    <td class="removed"><tt>SnapPeaTriangulation::ClassType</tt><br>
+    <tt>SnapPeaTriangulation::CoverType</tt><br>
+    <tt>SnapPeaTriangulation::CoverEnumerationType</tt><br>
+    <tt>SnapPeaTriangulation::SolutionType</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td><tt>SnapPeaTriangulation::Class</tt><br>
+    <tt>SnapPeaTriangulation::Cover</tt><br>
+    <tt>SnapPeaTriangulation::CoverEnumeration</tt><br>
+    <tt>SnapPeaTriangulation::Solution</tt></td>
+    <td>&nbsp;</td>
+</tr>
+<tr>
     <td class="removed"><tt>TreeTraversal&lt;Constraint, BanConstraint, IntType&gt;</tt><br>
     <tt>TreeEnumeration&lt;Constraint, BanConstraint, IntType&gt;</tt><br>
     <tt>TreeSingleSoln&lt;Constraint, BanConstraint, IntType&gt;</tt><br>
@@ -209,8 +233,8 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td><tt>TriangleType</tt></td>
     <td>This is now a global type, since it is now used with triangulations
     of all dimensions.  The enumeration values have also been
-    renamed&mdash;see the discussion above regarding general changes to
-    enumerations.</td>
+    renamed&mdash;see the discussion at the top of this page
+    regarding widespread changes to enumerations.</td>
 </tr>
 <tr>
     <td class="removed"><tt>Vertex&lt;3&gt;::Link</tt><br>
@@ -577,8 +601,8 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     Removed in Regina&nbsp;8.0</td>
     <td><tt>Triangulation&lt;3&gt;::move44()</tt><br>
     <tt>Triangulation&lt;4&gt;::move44()</tt></td>
-    <td>See also the general discussion above regarding the overhaul of how
-    elementary moves work in Regina.</td>
+    <td>See also the discussion at the top of this page on
+    widespread changes to elementary moves.</td>
 </tr>
 <tr>
     <td class="first"><tt>Triangulation&lt;3&gt;::idealToFinite()</tt><br>
@@ -640,8 +664,8 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td class="removed"><tt>Triangulation&lt;3&gt;::twoOneMove()</tt><br>
     Removed in Regina&nbsp;8.0</td>
     <td><tt>Triangulation&lt;3&gt;::move21()</tt></td>
-    <td>See also the general discussion above regarding the overhaul of how
-    elementary moves work in Regina.</td>
+    <td>See also the discussion at the top of this page on
+    widespread changes to elementary moves.</td>
 </tr>
 <tr>
     <td class="removed"><tt>Triangulation&lt;dim&gt;::twoZeroMove()</tt><br>
@@ -649,15 +673,15 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td><tt>Triangulation&lt;dim&gt;::move20()</tt></td>
     <td>These moves are also now available in all dimensions,
     not just dimensions 3 and 4.
-    See also the general discussion above regarding the overhaul of how
-    elementary moves work in Regina.</td>
+    See also the discussion at the top of this page on
+    widespread changes to elementary moves.</td>
 </tr>
 <tr>
     <td class="removed"><tt>Triangulation&lt;3&gt;::zeroTwoMove()</tt><br>
     Removed in Regina&nbsp;8.0</td>
     <td><tt>Triangulation&lt;3&gt;::move02()</tt></td>
-    <td>See also the general discussion above regarding the overhaul of how
-    elementary moves work in Regina.</td>
+    <td>See also the discussion at the top of this page on
+    widespread changes to elementary moves.</td>
 </tr>
 <tr>
     <td class="removed"><tt>TypeTrie::dominates(vector, length)</tt><br>
@@ -754,16 +778,16 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td>This removes old class constants such as
     <tt>Perm&lt;4&gt;::Sn_1</tt>.</td>
 </tr>
-<!------------------------------------------------------------------------->
-<!--tr><td class="deptype" colspan=4>Global Constants</td></tr>
+<tr><td class="deptype" colspan=4>Global Constants</td></tr>
 <tr>
-    <td class="removed"><tt>NS_FILTER_DEFAULT</tt><br>
-    Removed in Regina&nbsp;7.0</td>
-    <td><tt>NS_FILTER_LEGACY_DEFAULT</tt></td>
-    <td>The corresponding class <tt>SurfaceFilter</tt> is now an
-    abstract base class, and can no longer be instantiated directly.</td>
-</tr-->
-<!------------------------------------------------------------------------->
+    <td class="removed"><tt>All old global enumeration constants<br>
+    (e.g., <tt>NS_STANDARD</tt> and many more)<br>
+    Removed in Regina&nbsp;8.0</td>
+    <td>Scoped enumeration constants<br>
+    (e.g., <tt>NormalCoords::Standard</tt>)</td>
+    <td>See the discussion at the top of this page regarding widespread
+    changes to enumerations.</td>
+</tr>
 <tr><td class="deptype" colspan=4>Macros</td></tr>
 <tr>
     <td class="removed"><tt>ENABLE_MEMBER_FOR_REGINA_INTEGER</tt><br>
