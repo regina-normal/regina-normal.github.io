@@ -230,9 +230,9 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <tt>Laurent2&lt;T&gt;(xExp, yExp)</tt><br>
     Removed in Regina&nbsp;8.0</td>
     <td><tt>Laurent&lt;T&gt;::initExp(exponent)</tt><br>
-    <tt>Laurent&lt;T&gt;::monomial(exponent)</tt><br>
+    <tt>p = Laurent&lt;T&gt;::monomial(exponent)</tt><br>
     <tt>Laurent&lt;T, 2&gt;::initExp(xExp, yExp)</tt><br>
-    <tt>Laurent&lt;T, 2&gt;::monomial(xExp, yExp)</tt></td>
+    <tt>p = Laurent&lt;T, 2&gt;::monomial(xExp, yExp)</tt></td>
     <td>These were rewritten because it was not clear to the casual reader
     whether (for example) <tt>Laurent&lt;T&gt;(k)</tt>
     created the term <tt>x^k</tt> or the constant <tt>k</tt>.</td>
@@ -246,7 +246,8 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     constant <tt>k</tt>.</td>
 </tr>
 <tr>
-    <td class="first"><tt>Triangulation&lt;3&gt;(const Link&amp;)</tt></td>
+    <td class="removed"><tt>Triangulation&lt;3&gt;(const Link&amp;)</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>Link::complement()</tt></td>
     <td>&nbsp;</td>
 </tr>
@@ -385,7 +386,8 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td>See the discussion on elementary moves at the top of this page.</td>
 </tr>
 <tr>
-    <td class="first"><tt>Link::bracket(Algorithm, ProgressTracker*)</tt></td>
+    <td class="removed"><tt>Link::bracket(Algorithm, ProgressTracker*)</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>Link::bracket(Algorithm, int, ProgressTracker*)</tt></td>
     <td>The new integer argument specifies the number of threads to use,
     and defaults to 1.</td>
@@ -409,7 +411,8 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td>&nbsp;</td>
 </tr>
 <tr>
-    <td class="first"><tt>Link::jones(Algorithm, ProgressTracker*)</tt></td>
+    <td class="removed"><tt>Link::jones(Algorithm, ProgressTracker*)</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>Link::jones(Algorithm, int, ProgressTracker*)</tt></td>
     <td>The new integer argument specifies the number of threads to use,
     and defaults to 1.</td>
@@ -441,7 +444,8 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td>&nbsp;</td>
 </tr>
 <tr>
-    <td class="first"><tt>Matrix&lt;T&gt;::initialise()</tt></td>
+    <td class="removed"><tt>Matrix&lt;T&gt;::initialise()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>Matrix&lt;T&gt;::fill()</tt></td>
     <td>The rename clarifies that this routine has nothing to do with
     initialised vs uninitialised matrices.</td>
@@ -492,8 +496,9 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td>&nbsp;</td>
 </tr>
 <tr>
-    <td class="first"><tt>Perm&lt;n&gt;::cachedComp() with
-    two arguments</tt></td>
+    <td class="removed"><tt>Perm&lt;n&gt;::cachedComp() with
+    two arguments</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>Perm&lt;n&gt;::cachedConjugate()</tt>, or two uses of
     the one-argument <tt>Perm&lt;n&gt;::cachedComp()</tt></td>
     <td>The two-argument <tt>cachedComp()</tt> (i.e., a three-way product)
@@ -521,15 +526,13 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td>See the discussion on elementary moves at the top of this page.</td>
 </tr>
 <tr>
-    <td class="first"><tt>TreeBag::subtype()</tt></td>
-    <td><tt>TreeBag::niceIndex()</tt></td>
-    <td>&nbsp;</td>
-</tr>
-<tr>
-    <td class="first"><tt>TreeBag::type()</tt></td>
-    <td><tt>TreeBag::niceType()</tt></td>
-    <td>This function also now returns a <tt>NiceType</tt> enumeration value,
-    not an <tt>int</tt>.</td>
+    <td class="removed"><tt>TreeBag::type()</tt><br>
+    <tt>TreeBag::subtype()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td><tt>TreeBag::niceType()</tt><br>
+    <tt>TreeBag::niceIndex()</tt></td>
+    <td><tt>TreeBag::niceType()</tt> also now returns a
+    <tt>NiceType</tt> enumeration value, not an <tt>int</tt>.</td>
 </tr>
 <tr>
     <td class="removed"><tt>Triangle&lt;3&gt;::type()</tt><br>
@@ -608,24 +611,28 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     instead of modifying the current triangulation.</td>
 </tr>
 <tr>
-    <td class="first"><tt>Triangulation&lt;3&gt;::minimizeBoundary()</tt><br>
-    <tt>Triangulation&lt;3&gt;::minimizeVertices()</tt></td>
+    <td class="removed"><tt>Triangulation&lt;3&gt;::minimizeBoundary()</tt><br>
+    <tt>Triangulation&lt;3&gt;::minimizeVertices()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>Triangulation&lt;3&gt;::minimiseBoundary()</tt><br>
     <tt>Triangulation&lt;3&gt;::minimiseVertices()</tt></td>
     <td>Regina uses British English consistently throughout its API.</td>
 </tr>
 <tr>
-    <td class="first"><tt>Triangulation&lt;3&gt;::puncture(Tetrahedron&lt;3&gt;*)</tt></td>
+    <td class="removed"><tt>Triangulation&lt;3&gt;::puncture(Tetrahedron&lt;3&gt;*)</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>Triangulation&lt;3&gt;::puncture(Triangle&lt;3&gt;*)</tt></td>
     <td>The location argument (i.e., the triangle) is also now optional.</td>
 </tr>
 <tr>
-    <td class="first"><tt>Triangulation&lt;3&gt;::reorderTetrahedraBFS()</tt></td>
+    <td class="removed"><tt>Triangulation&lt;3&gt;::reorderTetrahedraBFS()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>Triangulation&lt;3&gt;::reorderBFS()</tt></td>
     <td>This function is also now available in all dimensions.</td>
 </tr>
 <tr>
-    <td class="first"><tt>Triangulation&lt;dim&gt;::simplifiedFundamentalGroup()</tt></td>
+    <td class="removed"><tt>Triangulation&lt;dim&gt;::simplifiedFundamentalGroup()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
     <td><tt>Triangulation&lt;dim&gt;::setGroupPresentation()</tt></td>
     <td>&nbsp;</td>
 </tr>
@@ -676,10 +683,10 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
 <tr>
     <td class="removed"><tt>regina::columnEchelonForm()</tt><br>
     Removed in Regina&nbsp;8.0</td>
-    <td><tt>Matrix::makeColumnHermiteCoB()</tt> combined with
-        <tt>Matrix::copyRows()</tt></td>
+    <td><tt>Matrix::copyRows()</tt> to select a subset of rows;<br>
+    <tt>Matrix::makeColumnHermiteCoB()</tt> to normalise the matrix</td>
     <td>If you were using this to compute inverses of integer matrices,
-        see also <tt>Matrix::inverse().</td>
+        a better alternative is now <tt>Matrix::inverse().</td>
 </tr>
 <tr>
     <td class="removed"><tt>regina::gcd()</tt><br><tt>regina::lcm()</tt><br>
@@ -694,8 +701,8 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td><tt>Matrix::makeRowBasis()</tt><br>
     <tt>Matrix::rowBasis()</tt><br>
     <tt>Matrix::rowBasisAndOrthComp()</tt></td>
-    <td>The new functions behave differently; see the documentation for
-    details.</td>
+    <td>The new functions remove redundant rows, instead of moving them
+    to the bottom.</td>
 </tr>
 <tr>
     <td class="removed"><tt>regina::simpler()</tt><br>
