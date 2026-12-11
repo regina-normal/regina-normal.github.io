@@ -373,6 +373,14 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
 <!------------------------------------------------------------------------->
 <tr><td class="deptype" colspan=4>Member Routines</td></tr>
 <tr>
+    <td class="first"><tt>Base64Decoder::done(bool)</tt><br>
+    (to control whitespace handling)</td>
+    <td>Call <tt>done()</tt> with no arguments;<br>
+    control whitespace handling via the class constructor</td>
+    <td>There are atypical scenarios in which this could cause a change in
+    behaviour; see the <tt>Base64Decoder</tt> documentation for details.</td>
+</tr>
+<tr>
     <td class="first"><tt>Bitmask::lessThan()</tt><br>
     <tt>Bitmask1&lt;T&gt;::lessThan()</tt><br>
     <tt>Bitmask2&lt;T&gt;::lessThan()</tt></td>
@@ -466,6 +474,21 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td>&nbsp;</td>
 </tr>
 <tr>
+    <td class="first"><tt>FileInfo::isInvalid</tt></td>
+    <td>&mdash;</td>
+    <td>Now that <tt>FileInfo::identify()</tt> throws an exception on error,
+    there are no more invalid <tt>FileInfo</tt> objects.
+    As a result, this routine now always returns <tt>false</tt>.</td>
+</tr>
+<tr>
+    <td class="first"><tt>Flags&lt;T&gt;::intValue()</tt><br>
+    <tt>Flags&lt;T&gt;::fromInt()</tt></td>
+    <td><tt>Flags&lt;T&gt;::baseValue()</tt><br>
+    <tt>Flags&lt;T&gt;::fromBase()</tt></td>
+    <td>These were renamed because <tt>Flags</tt> now supports enumerations
+    with any base C++ integer type.</td>
+</tr>
+<tr>
     <td class="first"><tt>GroupExpression::isTrivial()</tt></td>
     <td><tt>GroupExpression::empty()</tt></td>
     <td>&nbsp;</td>
@@ -500,11 +523,43 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td>&nbsp;</td>
 </tr>
 <tr>
+    <td class="first"><tt>Integer::longValue()</tt><br>
+    <tt>Integer::safeLongValue()</tt></td>
+    <td><tt>Integer::unsafeValue&lt;long&gt;()</tt><br>
+    <tt>Integer::safeValue&lt;long&gt;()</tt></td>
+    <td>The rename makes it clearer when you are not using range checking.
+    Moreover, both <tt>safeValue()</tt> and <tt>unsafeValue()</tt> can now
+    convert to arbitrary native C++ integer types (not just <tt>long</tt>).</td>
+</tr>
+<tr>
+    <td class="first"><tt>Integer::nativeValue&lt;bytes&gt;()</tt></td>
+    <td><tt>Integer::unsafeValue&lt;long&gt;()</tt> (no range checking)<br>
+    <tt>Integer::safeValue&lt;long&gt;()</tt> (with range checking)</td>
+    <td>The template parameter changes from the number of bytes
+    (e.g., <tt>8</tt>) to an explicit type (e.g., <tt>int64_t</tt>).</td>
+</tr>
+<tr>
     <td class="removed"><tt>Isomorphism&lt;dim&gt;::apply()</tt><br>
     <tt>Isomorphism&lt;dim&gt;::applyInPlace()</tt><br>
     Removed in Regina&nbsp;8.0</td>
     <td><tt>iso(tri)</tt><br><tt>tri&nbsp;=&nbsp;iso(tri)</tt></td>
     <td>&nbsp;</td>
+</tr>
+<tr>
+    <td class="first"><tt>LargeInteger::longValue()</tt><br>
+    <tt>LargeInteger::safeLongValue()</tt></td>
+    <td><tt>LargeInteger::unsafeValue&lt;long&gt;()</tt><br>
+    <tt>LargeInteger::safeValue&lt;long&gt;()</tt></td>
+    <td>The rename makes it clearer when you are not using range checking.
+    Moreover, both <tt>safeValue()</tt> and <tt>unsafeValue()</tt> can now
+    convert to arbitrary native C++ integer types (not just <tt>long</tt>).</td>
+</tr>
+<tr>
+    <td class="first"><tt>LargeInteger::nativeValue&lt;bytes&gt;()</tt></td>
+    <td><tt>LargeInteger::unsafeValue&lt;long&gt;()</tt> (no range checking)<br>
+    <tt>LargeInteger::safeValue&lt;long&gt;()</tt> (with range checking)</td>
+    <td>The template parameter changes from the number of bytes
+    (e.g., <tt>8</tt>) to an explicit type (e.g., <tt>int64_t</tt>).</td>
 </tr>
 <tr>
     <td class="removed"><tt>Laurent2&lt;T&gt;(polynomial, xShift, yShift)</tt><br>
@@ -697,10 +752,25 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td>&nbsp;</td>
 </tr>
 <tr>
+    <td class="first"><tt>Primes::primeDecompInt()</tt><br>
+    <tt>Primes::primePowerDecompInt()</tt><br>
+    (Python only)</td>
+    <td><tt>Primes::primeDecomp()</tt><br>
+    <tt>Primes::primePowerDecomp()</tt></td>
+    <td>This aligns the Python API with the C++ API.</td>
+</tr>
+<tr>
     <td class="removed"><tt>Tangle</tt>, local moves<br>
     Old-style functions removed in Regina&nbsp;8.0</td>
     <td>New-style functions added in Regina&nbsp;7.4</td>
     <td>See the discussion on elementary moves at the top of this page.</td>
+</tr>
+<tr>
+    <td class="first"><tt>TautEnumeration&lt;...&gt;::buildStructure()</tt><br>
+    <tt>TreeTraversal&lt;...&gt;::buildStructure()</tt></td>
+    <td><tt>TautEnumeration&lt;...&gt;::buildTautStructure()</tt><br>
+    <tt>TreeTraversal&lt;...&gt;::buildTautStructure()</tt></td>
+    <td>&nbsp;</td>
 </tr>
 <tr>
     <td class="removed"><tt>TreeBag::type()</tt><br>
