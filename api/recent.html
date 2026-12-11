@@ -94,13 +94,48 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <th>Replacement</th>
     <th>Comments</th>
 </tr>
+<!------------------------------------------------------------------------->
 <tr><td class="deptype" colspan=4>Headers</td></tr>
+<tr>
+    <td class="first"><tt>foreign/isosig.h</tt></td>
+    <td><tt>foreign/siglist.h</tt></td>
+    <td>&nbsp;</td>
+</tr>
+<tr>
+    <td class="first"><tt>maths/laurent2.h</tt></td>
+    <td><tt>maths/laurent.h</tt></td>
+    <td>The class <tt>Laurent2&lt;T&gt;</tt> also becomes
+    <tt>Laurent&lt;T, 2&gt;</tt> (see below).</td>
+</tr>
+<tr>
+    <td class="first"><tt>maths/matrixops.h</tt></td>
+    <td><tt>maths/matrix.h</tt></td>
+    <td>&nbsp;</td>
+</tr>
+<tr>
+    <td class="first"><tt>triangulation/facetpairing3.h</tt></td>
+    <td><tt>triangulation/facetpairing.h</tt></td>
+    <td>&nbsp;</td>
+</tr>
+<tr>
+    <td class="first"><tt>triangulation/generic.h</tt></td>
+    <td><tt>triangulation/hidim.h</tt></td>
+    <td>This is the main header to include if you are working in
+    dimension&nbsp;5 or above.</td>
+</tr>
 <tr>
     <td class="removed"><tt>triangulation/generic/*.h</tt><br>
     Removed in Regina&nbsp;8.0</td>
     <td>&mdash;</td>
     <td>Merged into the main headers <tt>triangulation/*.h</tt>.</td>
 </tr>
+<tr>
+    <td class="first"><tt>triangulation/isosigencoding.h</tt><br>
+    <tt>triangulation/isosigtype.h</tt></td>
+    <td><tt>triangulation/isosig.h</tt></td>
+    <td>&nbsp;</td>
+</tr>
+<!------------------------------------------------------------------------->
 <tr><td class="deptype" colspan=4>Classes, Enums and Type Aliases</td></tr>
 <tr>
     <td class="removed"><tt>BanConstraintBase</tt><br>
@@ -111,13 +146,26 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <tt>BanConstraint</tt>.</td>
 </tr>
 <tr>
+    <td class="first"><tt>Base64SigDecoder</tt><br>
+    <tt>Base64SigEncoder</tt></td>
+    <td><tt>Base64Decoder</tt><br>
+    <tt>Base64Encoder</tt></td>
+    <td>&nbsp;</td>
+</tr>
+<tr>
     <td class="removed"><tt>Base64SigEncoding</tt><br>
     Removed in Regina&nbsp;8.0</td>
-    <td><tt>Base64SigEncoder</tt> and <tt>Base64SigDecoder</tt></td>
+    <td><tt>Base64Encoder</tt> and <tt>Base64Decoder</tt></td>
     <td>The new classes carry state and have better error handling; however,
     this also means that this is not just a rename&mdash;if you were using
     <tt>Base64SigEncoding</tt> then you will need to read through how the
     interface has changed with the new classes.</td>
+</tr>
+<tr>
+    <td class="first"><tt>CallableArg&lt;...&gt;</tt></td>
+    <td>&mdash;</td>
+    <td>Regina no longer uses this, and its implementation is increasingly
+    outdated with respect to modern C++ standards.</td>
 </tr>
 <tr>
     <td class="removed"><tt>DegreeLessThan</tt><br>
@@ -140,6 +188,19 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td class="removed"><tt>DiscSpecIterator&lt;...&gt;</tt><br>
     Removed in Regina&nbsp;8.0</td>
     <td><tt>DiscSetSurfaceData&lt;...&gt;::DiscIterator</tt></td>
+    <td>&nbsp;</td>
+</tr>
+<tr>
+    <td class="first"><tt>FaithfulAssignment&lt;From, To&gt;</tt></td>
+    <td>&mdash;</td>
+    <td>This can be done using <tt>std::common_type_t</tt>; for example,
+    <tt>std::same_as&lt;std::common_type_t&lt;From, To&gt;, To&gt;</tt>.</td>
+</tr>
+<tr>
+    <td class="first"><tt>IsReginaArbitraryPrecisionInteger&lt;T&gt;</tt><br>
+    <tt>IsReginaInteger&lt;T&gt;</tt></td>
+    <td>Concept <tt>ArbitraryPrecisionInteger&lt;T&gt;</tt><br>
+    Concept <tt>ReginaInteger&lt;T&gt;</tt></td>
     <td>&nbsp;</td>
 </tr>
 <tr>
@@ -184,6 +245,12 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td>&nbsp;</td>
 </tr>
 <tr>
+    <td class="first"><tt>Manifold</tt></td>
+    <td><tt>Manifold&lt;3&gt;<tt></td>
+    <td>The deprecated type alias is only available in Python (since in C++
+    the name <tt>Manifold</tt> already refers to the new class template).</td>
+</tr>
+<tr>
     <td class="removed"><tt>Packet::ChangeEventSpan</tt><br>
     <tt>PacketData&lt;T&gt;::ChangeEventSpan</tt><br>
     Removed in Regina&nbsp;8.0</td>
@@ -204,6 +271,12 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td>The class <tt>PermSubSn</tt> is an internal implementation detail.</td>
 </tr>
 <tr>
+    <td class="first"><tt>safe_type_element&lt;...&gt;</tt></td>
+    <td>&mdash;</td>
+    <td>This was only used to support <tt>CallableArg</tt> (which is
+    also deprecated).</td>
+</tr>
+<tr>
     <td class="removed"><tt>SnapPeaTriangulation::ClassType</tt><br>
     <tt>SnapPeaTriangulation::CoverType</tt><br>
     <tt>SnapPeaTriangulation::CoverEnumerationType</tt><br>
@@ -213,6 +286,11 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <tt>SnapPeaTriangulation::Cover</tt><br>
     <tt>SnapPeaTriangulation::CoverEnumeration</tt><br>
     <tt>SnapPeaTriangulation::Solution</tt></td>
+    <td>&nbsp;</td>
+</tr>
+<tr>
+    <td class="first"><tt>StandardTriangulation</tt></td>
+    <td><tt>StandardSubcomplex&lt;3&gt;<tt></td>
     <td>&nbsp;</td>
 </tr>
 <tr>
@@ -250,6 +328,12 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
 <!------------------------------------------------------------------------->
 <tr><td class="deptype" colspan=4>Class Constructors</td></tr>
 <tr>
+    <td class="first"><tt>AbelianGroup(rank, invFac)</tt></td>
+    <td><tt>AbelianGroup(rank, invFac.begin(), invFac.end())</tt></td>
+    <td>Instead of passing the invariant factors as a container,
+    pass an iterator pair.</td>
+</tr>
+<tr>
     <td class="removed"><tt>Laurent&lt;T&gt;(exponent)</tt><br>
     <tt>Laurent2&lt;T&gt;(xExp, yExp)</tt><br>
     Removed in Regina&nbsp;8.0</td>
@@ -260,6 +344,17 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td>These were rewritten because it was not clear to the casual reader
     whether (for example) <tt>Laurent&lt;T&gt;(k)</tt>
     created the term <tt>x^k</tt> or the constant <tt>k</tt>.</td>
+</tr>
+<tr>
+    <td class="first"><tt>NativeInteger&lt;bytes&gt;(Integer value)</tt><br>
+    <tt>NativeInteger&lt;bytes&gt;(LargeInteger value)</tt></td>
+    <td><tt>NativeInteger&lt;bytes&gt;(value.safeValue&lt;N&gt;)</tt>
+    or<br>
+    <tt>NativeInteger&lt;bytes&gt;(value.unsafeValue&lt;N&gt;)</tt>,<br>
+    where <tt>N</tt> is the C++ integer type
+    <tt>NativeInteger&lt;bytes&gt;::Native</tt></td>
+    <td>This forces you to decide whether you want range checking or whether
+    you know in advance that the conversion will succeed.</td>
 </tr>
 <tr>
     <td class="removed"><tt>Polynomial&lt;T&gt;(degree)</tt><br>
@@ -404,6 +499,15 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td>&nbsp;</td>
 </tr>
 <tr>
+    <td class="first"><tt>Laurent&lt;T&gt;::invertX()</tt><br>
+    <tt>Laurent2&lt;T&gt;::invertX()</tt><br>
+    <tt>Laurent2&lt;T&gt;::invertY()</tt></td>
+    <td><tt>Laurent&lt;T&gt;::invert&lt;0&gt;()</tt><br>
+    <tt>Laurent&lt;T, 2&gt;::invert&lt;0&gt;()</tt><br>
+    <tt>Laurent&lt;T, 2&gt;::invert&lt;1&gt;()</tt></td>
+    <td>&nbsp;</td>
+</tr>
+<tr>
     <td class="removed"><tt>Link</tt>, local moves<br>
     Old-style functions removed in Regina&nbsp;8.0</td>
     <td>New-style functions added in Regina&nbsp;7.4</td>
@@ -425,8 +529,8 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
 <tr>
     <td class="first"><tt>Link::fromKnotSig()</tt></td>
     <td><tt>Link::fromSig()</tt></td>
-    <td>The old name is <i>not</i> deprecated, but the new name is preferred
-    since signatures now support multiple-component links also.</td>
+    <td>This routine now supports both first-generation and second-generation
+    signatures.</td>
 </tr>
 <tr>
     <td class="removed"><tt>Link::intelligentSimplify()</tt><br>
@@ -442,10 +546,12 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     and defaults to 1.</td>
 </tr>
 <tr>
-    <td class="first"><tt>Link::knotSig()</tt></td>
-    <td><tt>Link::sig()</tt></td>
-    <td>The old name is <i>not</i> deprecated, but the new name is preferred
-    since signatures now support multiple-component links also.</td>
+    <td class="first"><tt>Link::knotSig()</tt><br>
+    (for first-generation signatures)</td>
+    <td><tt>Link::neoSig()</tt><br>
+    (for second-generation signatures)</td>
+    <td>The old name is <i>not</i> deprecated, but it is recommended that you
+    move to second-generation signatures.</td>
 </tr>
 <tr>
     <td class="removed"><tt>LPConstraint...::constrain()</tt><br>
@@ -605,6 +711,12 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     widespread changes to elementary moves.</td>
 </tr>
 <tr>
+    <td class="first"><tt>Triangulation&lt;dim&gt;::fromIsoSig()</tt></td>
+    <td><tt>Triangulation&lt;dim&gt;::fromSig()</tt></td>
+    <td>This routine now supports both first-generation and second-generation
+    signatures.</td>
+</tr>
+<tr>
     <td class="first"><tt>Triangulation&lt;3&gt;::idealToFinite()</tt><br>
     <tt>Triangulation&lt;4&gt;::idealToFinite()</tt></td>
     <td><tt>Triangulation&lt;3&gt;::truncateIdeal()</tt><br>
@@ -626,6 +738,22 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td><tt>Triangulation&lt;3&gt;::recogniseHandlebody()</tt></td>
     <td>This returns an integer genus, not a boolean, and so the
     name has been changed to avoid any misinterpretation.</td>
+</tr>
+<tr>
+    <td class="first"><tt>Triangulation&lt;dim&gt;::isoSig()</tt><br>
+    <tt>Triangulation&lt;dim&gt;::isoSigDetail()</tt><br>
+    (for first-generation signatures)</td>
+    <td><tt>Triangulation&lt;dim&gt;::neoSig()</tt><br>
+    <tt>Triangulation&lt;dim&gt;::neoSigDetail()</tt><br>
+    (for second-generation signatures)</td>
+    <td>The old names are <i>not</i> deprecated, but it is recommended that you
+    move to second-generation signatures.</td>
+</tr>
+<tr>
+    <td class="first"><tt>Triangulation&lt;dim&gt;::isoSigComponentSize()</tt></td>
+    <td><tt>Triangulation&lt;dim&gt;::sigComponentSize()</tt></td>
+    <td>The new routine changes behaviour: it does some very basic
+    validity tests, and explicitly supports the empty triangulation.</td>
 </tr>
 <tr>
     <td class="removed"><tt>Triangulation&lt;dim&gt;::makeDoubleCover()</tt><br>
@@ -778,16 +906,36 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td>This removes old class constants such as
     <tt>Perm&lt;4&gt;::Sn_1</tt>.</td>
 </tr>
+<!------------------------------------------------------------------------->
 <tr><td class="deptype" colspan=4>Global Constants</td></tr>
 <tr>
-    <td class="removed"><tt>All old global enumeration constants<br>
+    <td class="removed">All old global enumeration constants<br>
     (e.g., <tt>NS_STANDARD</tt> and many more)<br>
     Removed in Regina&nbsp;8.0</td>
-    <td>Scoped enumeration constants<br>
+    <td>Scoped enumeration constants with cleaner names<br>
     (e.g., <tt>NormalCoords::Standard</tt>)</td>
     <td>See the discussion at the top of this page regarding widespread
     changes to enumerations.</td>
 </tr>
+<tr>
+    <td class="first">Python <tt>EqualityType</tt> enumeration constants<br>
+    (e.g., <tt>BY_VALUE</tt>, <tt>BY_REFERENCE</tt>, &hellip;)</td>
+    <td>Scoped enumeration constants with cleaner names<br>
+    (e.g., <tt>EqualityType.ByValue</tt>, <tt>EqualityType.ByReference</tt>,
+    &hellip;)</td>
+    <td>Unlike most enumeration constants (see above),
+    these old Python-only constants have been kept as deprecated aliases.</td>
+</tr>
+<tr>
+    <td class="first"><tt>is_cpp_integer_v&lt;T&gt;</tt><br>
+    <tt>is_signed_cpp_integer_v&lt;T&gt;</tt><br>
+    <tt>is_unsigned_cpp_integer_v&lt;T&gt;</tt></td>
+    <td>Concept <tt>CppInteger&lt;T&gt;</tt><br>
+    Concept <tt>SignedCppInteger&lt;T&gt;</tt><br>
+    Concept <tt>UnsignedCppInteger&lt;T&gt;</tt></td>
+    <td>&nbsp;</td>
+</tr>
+<!------------------------------------------------------------------------->
 <tr><td class="deptype" colspan=4>Macros</td></tr>
 <tr>
     <td class="removed"><tt>ENABLE_MEMBER_FOR_REGINA_INTEGER</tt><br>
