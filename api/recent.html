@@ -373,11 +373,28 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
 <!------------------------------------------------------------------------->
 <tr><td class="deptype" colspan=4>Member Routines</td></tr>
 <tr>
+    <td class="first"><tt>Bitmask::lessThan()</tt><br>
+    <tt>Bitmask1&lt;T&gt;::lessThan()</tt><br>
+    <tt>Bitmask2&lt;T&gt;::lessThan()</tt></td>
+    <td><tt>Bitmask::numericalComp()</tt><br>
+    <tt>Bitmask1&lt;T&gt;::numericalComp()</tt><br>
+    <tt>Bitmask2&lt;T&gt;::numericalComp()</tt></td>
+    <td>This replaces a boolean comparison (like <tt>&lt;</tt>)
+    with a three-way comparison (like <tt>&lt;=&gt;).</td>
+</tr>
+<tr>
     <td class="removed"><tt>BoolSet::empty()</tt><br>
     Removed in Regina&nbsp;7.4</td>
     <td><tt>BoolSet::clear()</tt></td>
     <td>This rename was to avoid confusion with the more common pattern where
     <tt>empty()</tt> is a read-only query, not a destructive action.</td>
+</tr>
+<tr>
+    <td class="first"><tt>BoolSet::setByteCode(code)</tt><br>
+    <tt>BoolSet::setStringCode(code)</tt></td>
+    <td><tt>b = BoolSet::fromByteCode(code)</tt><br>
+    <tt>b = BoolSet::fromStringCode(code)</tt></td>
+    <td>&nbsp;</td>
 </tr>
 <tr>
     <td class="removed"><tt>CensusDB::lookup()</tt><br>
@@ -405,11 +422,16 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
 </tr>
 <tr>
     <td class="removed"><tt>DiscSpecIterator&lt;...&gt;::init()</tt><br>
-    <tt>DiscSpecIterator&lt;...&gt;::done()</tt><br>
     Removed in Regina&nbsp;8.0</td>
     <td><tt>DiscSetSurfaceData&lt;...&gt;::DiscIterator</tt> assignment
-        operator<br>
-    <tt>DiscSetSurfaceData&lt;...&gt;::DiscIterator</tt> boolean operator</td>
+        operator</td>
+    <td>&nbsp;</td>
+</tr>
+<tr>
+    <td class="removed"><tt>DiscSpecIterator&lt;...&gt;::done()</tt><br>
+    Removed in Regina&nbsp;8.0</td>
+    <td><tt>DiscSetSurfaceData&lt;...&gt;::DiscIterator</tt> boolean
+        operator</td>
     <td>The boolean operator negates the old <tt>done()</tt>.  That is,
         the new <tt>if (it)</tt> is equivalent to the old
         <tt>if (! it.done())</tt>.</td>
@@ -441,6 +463,16 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td class="removed"><tt>FacetPairing&lt;3&gt;::followChain(size_t&amp;, ...)</tt><br>
     Removed in Regina&nbsp;8.0</td>
     <td><tt>FacetPairing&lt;3&gt;::followChain(ssize_t&amp;, ...)</tt></td>
+    <td>&nbsp;</td>
+</tr>
+<tr>
+    <td class="first"><tt>GroupExpression::isTrivial()</tt></td>
+    <td><tt>GroupExpression::empty()</tt></td>
+    <td>&nbsp;</td>
+</tr>
+<tr>
+    <td class="first"><tt>GroupExpression::erase()</tt></td>
+    <td><tt>GroupExpression::clear()</tt></td>
     <td>&nbsp;</td>
 </tr>
 <tr>
@@ -591,8 +623,23 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td class="removed"><tt>Matrix&lt;T&gt;::rowEchelonForm()</tt><br>
     <tt>Matrix&lt;T&gt;::columnEchelonForm()</tt><br>
     Removed in Regina&nbsp;8.0</td>
-    <td><tt>Matrix&lt;T&gt;::makeRowHermite()</tt><br>
-    <tt>Matrix&lt;T&gt;::makeColumnHermite()</tt></td>
+    <td><tt>Matrix&lt;T&gt;::rowHermite()</tt><br>
+    <tt>Matrix&lt;T&gt;::columnHermite()</tt><br>
+    <tt>Matrix&lt;T&gt;::columnHermiteCoB()</tt><br>
+    <tt>Matrix&lt;T&gt;::makeRowHermite()</tt><br>
+    <tt>Matrix&lt;T&gt;::makeColumnHermite()</tt><br>
+    <tt>Matrix&lt;T&gt;::makeColumnHermiteCoB()</tt></td>
+    <td>&nbsp;</td>
+</tr>
+<tr>
+    <td class="first"><tt>Matrix&lt;T&gt;::smithNormalForm()</tt><br>
+    <tt>Matrix&lt;T&gt;::metricalSmithNormalForm()</tt></td>
+    <td><tt>Matrix::smith()<tt><br>
+    <tt>Matrix::smithCoB()</tt><br>
+    <tt>Matrix::smithCoB(SNFAlgorithm::Metrical)</tt><br>
+    <tt>Matrix::makeSmith()</tt><br>
+    <tt>Matrix::makeSmithCoB()</tt><br>
+    <tt>Matrix::makeSmithCoB(SNFAlgorithm::Metrical)</tt></td>
     <td>&nbsp;</td>
 </tr>
 <tr>
@@ -847,6 +894,18 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td>GCD and LCM are now offered as part of the C++17 standard.</td>
 </tr>
 <tr>
+    <td class="first"><tt>regina::metricalSmithNormalForm()</tt></td>
+    <td><tt>Matrix::smithCoB(SNFAlgorithm::Metrical)</tt><br>
+    <tt>Matrix::makeSmithCoB(SNFAlgorithm::Metrical)</tt></td>
+    <td>&nbsp;</td>
+</tr>
+<tr>
+    <td class="first"><tt>regina::preImageOfLattice()</tt></td>
+    <td><tt>Matrix::preimageOfLattice()</tt></td>
+    <td>Note the case change.  Also, the new function requires that the lattice
+    actually lies within the range of the given homomorphism).</td>
+</tr>
+<tr>
     <td class="removed"><tt>regina::rowBasis()</tt><br>
     <tt>regina::rowBasisAndOrthComp()</tt><br>
     Removed in Regina&nbsp;8.0</td>
@@ -866,11 +925,26 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <tt>a&nbsp;&lt;=&gt;&nbsp;b</tt>.</td>
 </tr>
 <tr>
+    <td class="first"><tt>regina::smithNormalForm()</tt></td>
+    <td><tt>Matrix::smith()<tt><br>
+    <tt>Matrix::smithCoB()</tt><br>
+    <tt>Matrix::makeSmith()</tt><br>
+    <tt>Matrix::makeSmithCoB()</tt></td>
+    <td>&nbsp;</td>
+</tr>
+<tr>
     <td class="removed"><tt>regina::torsionAutInverse()</tt><br>
     Removed in Regina&nbsp;8.0</td>
     <td>&mdash;</td>
     <td>This is now a private implementation detail within
     <tt>MarkedAbelianGroup</tt>.</td>
+</tr>
+<tr>
+    <td class="first"><tt>regina::valueOf(string, T&amp; dest)</tt><br>
+    <tt>regina::valueOf(string, BoolSet&amp; dest)</tt></td>
+    <td><tt>dest = regina::parse&lt;T&gt;(string)<tt><br>
+    <tt>dest = BoolSet::fromStringCode(string)<tt></td>
+    <td>The new routines throw an exception on error.</td>
 </tr>
 <!------------------------------------------------------------------------->
 <tr><td class="deptype" colspan=4>Class Constants</td></tr>
