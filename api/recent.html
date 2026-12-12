@@ -277,6 +277,13 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     also deprecated).</td>
 </tr>
 <tr>
+    <td class="first"><tt>SFSpace::Class</tt></td>
+    <td><tt>SFSpace::BundleType</tt></td>
+    <td>The 11 old base classes have been replaced with 8 new bundle types,
+        and the conversion is not straightforward in all cases.  See the
+        <tt>SFSpace</tt> API documentation for details.</td>
+</tr>
+<tr>
     <td class="removed"><tt>SnapPeaTriangulation::ClassType</tt><br>
     <tt>SnapPeaTriangulation::CoverType</tt><br>
     <tt>SnapPeaTriangulation::CoverEnumerationType</tt><br>
@@ -363,6 +370,13 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td>This was rewritten because it was not clear to the casual reader
     whether <tt>Polynomial(k)</tt> created the term <tt>x^k</tt> or the
     constant <tt>k</tt>.</td>
+</tr>
+<tr>
+    <td class="first"><tt>SFSpace(SFSpace::Class, ...)</tt></td>
+    <td><tt>SFSpace(SFSpace::BundleType, ...)</tt></td>
+    <td>The 11 old base classes have been replaced with 8 new bundle types,
+        and the conversion is not straightforward in all cases.  See the
+        <tt>SFSpace</tt> API documentation for details.</td>
 </tr>
 <tr>
     <td class="removed"><tt>Triangulation&lt;3&gt;(const Link&amp;)</tt><br>
@@ -758,6 +772,18 @@ The red cells indicate code that has <b>already been removed</b> from Regina.
     <td><tt>Primes::primeDecomp()</tt><br>
     <tt>Primes::primePowerDecomp()</tt></td>
     <td>This aligns the Python API with the C++ API.</td>
+</tr>
+<tr>
+    <td class="first"><tt>SFSpace::baseClass()</tt></td>
+    <td><tt>SFSpace::bundleType()</tt></td>
+    <td>The 11 old base classes have been replaced with 8 new bundle types,
+        and the conversion is not straightforward in all cases.  See the
+        <tt>SFSpace</tt> API documentation for details.</td>
+</tr>
+<tr>
+    <td class="first"><tt>SFSpace::fibreCount()</tt></td>
+    <td><tt>SFSpace::countFibres()</tt></td>
+    <td>&nbsp;</td>
 </tr>
 <tr>
     <td class="removed"><tt>Tangle</tt>, local moves<br>
