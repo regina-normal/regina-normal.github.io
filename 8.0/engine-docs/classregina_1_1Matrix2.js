@@ -1,0 +1,28 @@
+var classregina_1_1Matrix2 =
+[
+    [ "Matrix2", "classregina_1_1Matrix2.html#a92f187f7bf56e41b7293b8b2ed4267e9", null ],
+    [ "Matrix2", "classregina_1_1Matrix2.html#a8e7eaeb66ceb7145aa51d6640a74cbf8", null ],
+    [ "Matrix2", "classregina_1_1Matrix2.html#ac2a724250987bcd245fa4693d2c96b9d", null ],
+    [ "determinant", "classregina_1_1Matrix2.html#a8b178a91ef50cda736fefd2dfc529278", null ],
+    [ "inverse", "classregina_1_1Matrix2.html#ac34b94c61227ba6abfe41214aa84568a", null ],
+    [ "invert", "classregina_1_1Matrix2.html#a78ae776b882bdffa010749ec55108233", null ],
+    [ "isIdentity", "classregina_1_1Matrix2.html#a99ff2d422301b539ea8b73ae8a6f5f99", null ],
+    [ "isZero", "classregina_1_1Matrix2.html#a7b3438d75038be1e0dbf285516e13710", null ],
+    [ "negate", "classregina_1_1Matrix2.html#a5ced8925ff11fe22c3c879a18484bd05", null ],
+    [ "operator*", "classregina_1_1Matrix2.html#afdc93c6391c3b653836bfcf749cad2a9", null ],
+    [ "operator*", "classregina_1_1Matrix2.html#a0c54b988f95deb1407ba8eb3343ec634", null ],
+    [ "operator*=", "classregina_1_1Matrix2.html#a8985d34bf42518886cebd79c2f690731", null ],
+    [ "operator*=", "classregina_1_1Matrix2.html#a127d57d7670b0c36eb1775d79209deb5", null ],
+    [ "operator+", "classregina_1_1Matrix2.html#a3140edb60de4fff695522e48eab740c2", null ],
+    [ "operator+=", "classregina_1_1Matrix2.html#a6bf400f956de923ba6859b8eabff8df8", null ],
+    [ "operator-", "classregina_1_1Matrix2.html#a27fc78468e32f2cf21ddfdc28301c217", null ],
+    [ "operator-", "classregina_1_1Matrix2.html#ab11747d4ea960ff23b366365214ed5b6", null ],
+    [ "operator-=", "classregina_1_1Matrix2.html#a30f71e53563a7dfc3bbbde9ac15c0f08", null ],
+    [ "operator=", "classregina_1_1Matrix2.html#a8c8d01b79782d8c4461d53dc3c6d17ac", null ],
+    [ "operator==", "classregina_1_1Matrix2.html#acec6bb1df18218e6ac641ed5eefceaa7", null ],
+    [ "operator[]", "classregina_1_1Matrix2.html#abf0a047d9a3445164087f4635b41750b", null ],
+    [ "operator[]", "classregina_1_1Matrix2.html#abdc8f2ada9595d4d51cc51a7d8a70fb2", null ],
+    [ "swap", "classregina_1_1Matrix2.html#a8a757f0f40a36af059caf9df64993cb9", null ],
+    [ "transpose", "classregina_1_1Matrix2.html#a53d3e5f42132d75df71cdbd7ad8afc5e", null ],
+    [ "operator<<", "classregina_1_1Matrix2.html#a7542a04ec665c48c2f09cd9c68c4e3d1", null ]
+];

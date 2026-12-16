@@ -1,0 +1,27 @@
+var classregina_1_1LPData =
+[
+    [ "LPData", "classregina_1_1LPData.html#a32a07352d509407bb4069b0fe7f6e763", null ],
+    [ "LPData", "classregina_1_1LPData.html#a6a0c9269244cba18cdb2196f9d4b54ff", null ],
+    [ "~LPData", "classregina_1_1LPData.html#ad3fdfaf12c8b7b3de098020a14a3e833", null ],
+    [ "columns", "classregina_1_1LPData.html#a723f38fa4fd47aeaafb9f3e377340fc9", null ],
+    [ "constrainOct", "classregina_1_1LPData.html#af081bd9155f732c200af0b46bb66786a", null ],
+    [ "constrainPositive", "classregina_1_1LPData.html#a068a77d5f6d33aa03cf4a247f65faaab", null ],
+    [ "constrainZero", "classregina_1_1LPData.html#abbba31be651892f3ff801058750668e2", null ],
+    [ "coordinateColumns", "classregina_1_1LPData.html#a93957d111c2ee2f7529a2d6679c734e2", null ],
+    [ "detail", "classregina_1_1LPData.html#ac2e81e576b58c7d8f52c252c4eb19cda", null ],
+    [ "extractStrictSolution", "classregina_1_1LPData.html#a54a8113f1ed13bb5c8217955b10e3e68", null ],
+    [ "extractSurfaceSolution", "classregina_1_1LPData.html#afa3d282719ed538941326d6fb4abf6ba", null ],
+    [ "extractTautSolution", "classregina_1_1LPData.html#acbf631b2d5c170b2156159390666c220", null ],
+    [ "initClone", "classregina_1_1LPData.html#a9ec150424a3d6abed61a9d7d88290c6f", null ],
+    [ "initStart", "classregina_1_1LPData.html#a7c8d521075b8f974d168c1db38832079", null ],
+    [ "isActive", "classregina_1_1LPData.html#a212c139016600e9cf40c9d979593cb50", null ],
+    [ "isFeasible", "classregina_1_1LPData.html#a40aba2594c915b6db590624e00cdd807", null ],
+    [ "operator=", "classregina_1_1LPData.html#ace811f2ee9ab298babbb5db21c00ac43", null ],
+    [ "reserve", "classregina_1_1LPData.html#a4160542ed9b16c0859fede7883e0c836", null ],
+    [ "sign", "classregina_1_1LPData.html#ade1765366adcfd6dce6677731095967e", null ],
+    [ "str", "classregina_1_1LPData.html#a2212a7a96adf2538ea875d49a98d99ad", null ],
+    [ "swap", "classregina_1_1LPData.html#a47b6a0d0ee17aed1cb9784d62b1961e9", null ],
+    [ "utf8", "classregina_1_1LPData.html#ae34f42ab7aca350cf7b1dd6f2240a7f2", null ],
+    [ "writeTextLong", "classregina_1_1LPData.html#ab599d3ea917a3f44f520c1408a746f4a", null ],
+    [ "writeTextShort", "classregina_1_1LPData.html#a5f266d5d2eacea5f9a5a8b7ab7b1a152", null ]
+];

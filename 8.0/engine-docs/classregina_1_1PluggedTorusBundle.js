@@ -1,0 +1,25 @@
+var classregina_1_1PluggedTorusBundle =
+[
+    [ "PluggedTorusBundle", "classregina_1_1PluggedTorusBundle.html#a847c66610e4b12a77d7b54e1648f693b", null ],
+    [ "PluggedTorusBundle", "classregina_1_1PluggedTorusBundle.html#a815d7baf70c90de27eea5bfea3936073", null ],
+    [ "bundle", "classregina_1_1PluggedTorusBundle.html#a50e7a9fdb3b392e267d13ee0097aed2f", null ],
+    [ "bundleIso", "classregina_1_1PluggedTorusBundle.html#a5de0997eb055634ef733278f36565c3d", null ],
+    [ "detail", "classregina_1_1PluggedTorusBundle.html#ac2e81e576b58c7d8f52c252c4eb19cda", null ],
+    [ "matchingReln", "classregina_1_1PluggedTorusBundle.html#a88ddf03fb89d727059cf9105f7022300", null ],
+    [ "name", "classregina_1_1PluggedTorusBundle.html#a85b823532c23c44f4f097cd7ef0b8581", null ],
+    [ "operator=", "classregina_1_1PluggedTorusBundle.html#abad46d8cd70e42cc53238c13262eb144", null ],
+    [ "operator=", "classregina_1_1PluggedTorusBundle.html#ade5eef83d25f9f9293537c9caa6476f4", null ],
+    [ "operator==", "classregina_1_1PluggedTorusBundle.html#ab2a388d78b500cb978911ba72b00c6dd", null ],
+    [ "recognise", "classregina_1_1PluggedTorusBundle.html#a0448a0d3107f0b2c933ab9c309f926c9", null ],
+    [ "recognise", "classregina_1_1PluggedTorusBundle.html#adb4633d106e451c9651edd59e48c51cd", null ],
+    [ "recognise", "classregina_1_1PluggedTorusBundle.html#a9c43bb4de89526eb78f5e57220abf95c", null ],
+    [ "region", "classregina_1_1PluggedTorusBundle.html#a21d2b41297a9db787e7863c76c32628d", null ],
+    [ "str", "classregina_1_1PluggedTorusBundle.html#a2212a7a96adf2538ea875d49a98d99ad", null ],
+    [ "swap", "classregina_1_1PluggedTorusBundle.html#aba055184a3618d3805541a9efe169685", null ],
+    [ "texName", "classregina_1_1PluggedTorusBundle.html#ab4d8705373d9b1348ad35f87357699bf", null ],
+    [ "utf8", "classregina_1_1PluggedTorusBundle.html#ae34f42ab7aca350cf7b1dd6f2240a7f2", null ],
+    [ "writeName", "classregina_1_1PluggedTorusBundle.html#a796969500ed1b6b21a768e3578f5afa5", null ],
+    [ "writeTeXName", "classregina_1_1PluggedTorusBundle.html#a4ba8506269aa6e58225f308743e22edd", null ],
+    [ "writeTextLong", "classregina_1_1PluggedTorusBundle.html#a4278557170643a37470486a03599153d", null ],
+    [ "writeTextShort", "classregina_1_1PluggedTorusBundle.html#abebf46d908be45fa2fe20fcdfcc2a46b", null ]
+];

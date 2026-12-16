@@ -1,0 +1,26 @@
+var files_dup =
+[
+    [ "algebra", "dir_e53b58e09df6ccf29305fb05aac16e30.html", "dir_e53b58e09df6ccf29305fb05aac16e30" ],
+    [ "angle", "dir_3def763483d6ac7d902aad0a6113698b.html", "dir_3def763483d6ac7d902aad0a6113698b" ],
+    [ "census", "dir_636fc1d78b312448a0661100c3501f30.html", "dir_636fc1d78b312448a0661100c3501f30" ],
+    [ "concepts", "dir_c975e1e0823c0d7ee49b6602cba6f7dc.html", "dir_c975e1e0823c0d7ee49b6602cba6f7dc" ],
+    [ "core", "dir_4270bfced15e0e73154b13468c7c9ad9.html", "dir_4270bfced15e0e73154b13468c7c9ad9" ],
+    [ "enumerate", "dir_163af6e1c34ee0625e0c81037764c40f.html", "dir_163af6e1c34ee0625e0c81037764c40f" ],
+    [ "file", "dir_fb6598a949f0f53f82ac9a1a956124c7.html", "dir_fb6598a949f0f53f82ac9a1a956124c7" ],
+    [ "foreign", "dir_916ec5613e48899d8d8a0255a2d5131f.html", "dir_916ec5613e48899d8d8a0255a2d5131f" ],
+    [ "hypersurface", "dir_75b972144334c8e6f765d940238b8187.html", "dir_75b972144334c8e6f765d940238b8187" ],
+    [ "link", "dir_fd2bfa8c1cca782f2823b8ccf16d6072.html", "dir_fd2bfa8c1cca782f2823b8ccf16d6072" ],
+    [ "manifold", "dir_20f05c66c84402439ab4c7ca6002c9e3.html", "dir_20f05c66c84402439ab4c7ca6002c9e3" ],
+    [ "maths", "dir_30026c97440a023881610365dcda6ea2.html", "dir_30026c97440a023881610365dcda6ea2" ],
+    [ "packet", "dir_1a7c231c2fb41a85202e7831a8ad9b78.html", "dir_1a7c231c2fb41a85202e7831a8ad9b78" ],
+    [ "progress", "dir_5d631633fbfc38cd2780c6720d8d2fe3.html", "dir_5d631633fbfc38cd2780c6720d8d2fe3" ],
+    [ "snappea", "dir_075e2982a4c83d92d0c68b915ac34233.html", "dir_075e2982a4c83d92d0c68b915ac34233" ],
+    [ "split", "dir_b982582bd64bce545a74c9b969736d05.html", "dir_b982582bd64bce545a74c9b969736d05" ],
+    [ "subcomplex", "dir_d094d4c615ee41ed424ca2219c1639e7.html", "dir_d094d4c615ee41ed424ca2219c1639e7" ],
+    [ "surface", "dir_3eca864c65823895cb378d0a822acbce.html", "dir_3eca864c65823895cb378d0a822acbce" ],
+    [ "treewidth", "dir_36dcc27ce7331c395bf1ac334ef2f169.html", "dir_36dcc27ce7331c395bf1ac334ef2f169" ],
+    [ "triangulation", "dir_b3cd6a1b3d36df3ab864de207d658b7c.html", "dir_b3cd6a1b3d36df3ab864de207d658b7c" ],
+    [ "utilities", "dir_df38b2a5d584e0f6066b4518b95c638b.html", "dir_df38b2a5d584e0f6066b4518b95c638b" ],
+    [ "docs.h", "docs_8h.html", null ],
+    [ "regina-core.h", "regina-core_8h.html", "regina-core_8h" ]
+];

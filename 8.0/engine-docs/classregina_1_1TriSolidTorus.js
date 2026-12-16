@@ -1,0 +1,27 @@
+var classregina_1_1TriSolidTorus =
+[
+    [ "TriSolidTorus", "classregina_1_1TriSolidTorus.html#ab8329c7b3c4d4f19316b74fdcfdb6e52", null ],
+    [ "areAnnuliLinkedAxis", "classregina_1_1TriSolidTorus.html#a707fabad06bddb7bad0912943e3fbf0e", null ],
+    [ "areAnnuliLinkedMajor", "classregina_1_1TriSolidTorus.html#a7a1ee6aad9a26b075e526c78112e725d", null ],
+    [ "detail", "classregina_1_1TriSolidTorus.html#ac2e81e576b58c7d8f52c252c4eb19cda", null ],
+    [ "detail", "classregina_1_1TriSolidTorus.html#ac2e81e576b58c7d8f52c252c4eb19cda", null ],
+    [ "isAnnulusSelfIdentified", "classregina_1_1TriSolidTorus.html#a141c44989392c2210f6097fc994e455d", null ],
+    [ "name", "classregina_1_1TriSolidTorus.html#a85b823532c23c44f4f097cd7ef0b8581", null ],
+    [ "operator=", "classregina_1_1TriSolidTorus.html#ae2b0625b754e33a0b6e8534a00546646", null ],
+    [ "operator==", "classregina_1_1TriSolidTorus.html#a743c849d5dd7aa4b9bed1c48ff87b2c7", null ],
+    [ "recognise", "classregina_1_1TriSolidTorus.html#adb4633d106e451c9651edd59e48c51cd", null ],
+    [ "recognise", "classregina_1_1TriSolidTorus.html#a9c43bb4de89526eb78f5e57220abf95c", null ],
+    [ "recognise", "classregina_1_1TriSolidTorus.html#a17d0e17b8ca6a166044aa378746b670f", null ],
+    [ "str", "classregina_1_1TriSolidTorus.html#a2212a7a96adf2538ea875d49a98d99ad", null ],
+    [ "str", "classregina_1_1TriSolidTorus.html#a2212a7a96adf2538ea875d49a98d99ad", null ],
+    [ "swap", "classregina_1_1TriSolidTorus.html#a43715b45013b47d925ed032ec22e1fdc", null ],
+    [ "tetrahedron", "classregina_1_1TriSolidTorus.html#a6309e86d2d4d03d34cc5d750bd1fc393", null ],
+    [ "texName", "classregina_1_1TriSolidTorus.html#ab4d8705373d9b1348ad35f87357699bf", null ],
+    [ "utf8", "classregina_1_1TriSolidTorus.html#ae34f42ab7aca350cf7b1dd6f2240a7f2", null ],
+    [ "utf8", "classregina_1_1TriSolidTorus.html#ae34f42ab7aca350cf7b1dd6f2240a7f2", null ],
+    [ "vertexRoles", "classregina_1_1TriSolidTorus.html#a7a73c2957fd960d42c0b493726f7f994", null ],
+    [ "writeName", "classregina_1_1TriSolidTorus.html#a45703ff36060192b4d248e30d9eb20cb", null ],
+    [ "writeTeXName", "classregina_1_1TriSolidTorus.html#af42be4348d68170c65a146398cc246eb", null ],
+    [ "writeTextLong", "classregina_1_1TriSolidTorus.html#a2740a0f601924e6cea38b408de4215e5", null ],
+    [ "writeTextShort", "classregina_1_1TriSolidTorus.html#a5f38a5d9000e29e07b4746953b71a3ca", null ]
+];

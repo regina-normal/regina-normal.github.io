@@ -1,0 +1,25 @@
+var classregina_1_1SatRegion =
+[
+    [ "SatRegion", "classregina_1_1SatRegion.html#a575e2b386bf715799faf544410dfa08e", null ],
+    [ "SatRegion", "classregina_1_1SatRegion.html#aa18fba481052279875291df667870579", null ],
+    [ "beginsRegion", "classregina_1_1SatRegion.html#a4f9c815a51f3020812c3f1f0eabf30fd", null ],
+    [ "block", "classregina_1_1SatRegion.html#a4255538ba46d95a9b30006a2c3bce74d", null ],
+    [ "blockAbbrs", "classregina_1_1SatRegion.html#a140658983545f956f34dfd7ae276cc70", null ],
+    [ "blockIndex", "classregina_1_1SatRegion.html#a59ef8dd460a89b382fc69595f8c9a63d", null ],
+    [ "boundaryAnnulus", "classregina_1_1SatRegion.html#aceb4fcceb646e963b369096c9a108851", null ],
+    [ "countBlocks", "classregina_1_1SatRegion.html#a1e4c4f5ee3dfdef6e1d0de12725a2d19", null ],
+    [ "countBoundaryAnnuli", "classregina_1_1SatRegion.html#af734993f78119277480e8fcc82a9defd", null ],
+    [ "createSFS", "classregina_1_1SatRegion.html#a170e87092117407fb4886baac70d0da6", null ],
+    [ "detail", "classregina_1_1SatRegion.html#ac2e81e576b58c7d8f52c252c4eb19cda", null ],
+    [ "find", "classregina_1_1SatRegion.html#aa41774e02c4b20685ea1d2ae2c2890f2", null ],
+    [ "operator=", "classregina_1_1SatRegion.html#afa559e0a732acce49a3ce77cd77e0df8", null ],
+    [ "operator=", "classregina_1_1SatRegion.html#a2989a5cf6774ace0e9d3cf6e157b55c8", null ],
+    [ "operator==", "classregina_1_1SatRegion.html#ac6d1cf944081420c47b3c5389b132120", null ],
+    [ "str", "classregina_1_1SatRegion.html#a2212a7a96adf2538ea875d49a98d99ad", null ],
+    [ "swap", "classregina_1_1SatRegion.html#a126fabcb11030f0eae27c717984c82de", null ],
+    [ "utf8", "classregina_1_1SatRegion.html#ae34f42ab7aca350cf7b1dd6f2240a7f2", null ],
+    [ "writeBlockAbbrs", "classregina_1_1SatRegion.html#aa09d512dd41181f4bb0394281d7623fa", null ],
+    [ "writeDetail", "classregina_1_1SatRegion.html#a0913963357b5660ea996226a70ce91a0", null ],
+    [ "writeTextLong", "classregina_1_1SatRegion.html#a0ad76b1305eb7d9115e0aac71432b983", null ],
+    [ "writeTextShort", "classregina_1_1SatRegion.html#a556a1ced4a7a188ecc761e6f12f068cf", null ]
+];

@@ -1,0 +1,25 @@
+var classregina_1_1LayeredLensSpace =
+[
+    [ "LayeredLensSpace", "classregina_1_1LayeredLensSpace.html#a5723d5991a28eb0995c3af58e10aa650", null ],
+    [ "detail", "classregina_1_1LayeredLensSpace.html#ac2e81e576b58c7d8f52c252c4eb19cda", null ],
+    [ "isSnapped", "classregina_1_1LayeredLensSpace.html#aaad921715bbfd71029a4cbf9c76ba262", null ],
+    [ "isTwisted", "classregina_1_1LayeredLensSpace.html#afa3f7665028d10ea46d5319cbb1a74da", null ],
+    [ "mobiusBoundaryGroup", "classregina_1_1LayeredLensSpace.html#ab9d2e5fc3f15883cb14082366e55a570", null ],
+    [ "name", "classregina_1_1LayeredLensSpace.html#a85b823532c23c44f4f097cd7ef0b8581", null ],
+    [ "operator=", "classregina_1_1LayeredLensSpace.html#acff3ca6548c0f325ecc94eedcbfb6c17", null ],
+    [ "operator==", "classregina_1_1LayeredLensSpace.html#a117826a2638c38a3ad5c75687449e041", null ],
+    [ "p", "classregina_1_1LayeredLensSpace.html#a1bcc7a4e0c35b841f20cc0bd43f008aa", null ],
+    [ "q", "classregina_1_1LayeredLensSpace.html#a7cfb30b05a416384a2d076ed26ea335b", null ],
+    [ "recognise", "classregina_1_1LayeredLensSpace.html#a11733a89288fb5048d6ea0c5a44dc633", null ],
+    [ "recognise", "classregina_1_1LayeredLensSpace.html#adb4633d106e451c9651edd59e48c51cd", null ],
+    [ "recognise", "classregina_1_1LayeredLensSpace.html#a9c43bb4de89526eb78f5e57220abf95c", null ],
+    [ "str", "classregina_1_1LayeredLensSpace.html#a2212a7a96adf2538ea875d49a98d99ad", null ],
+    [ "swap", "classregina_1_1LayeredLensSpace.html#a39fd69de1e986a7875fa196fa8c2cb00", null ],
+    [ "texName", "classregina_1_1LayeredLensSpace.html#ab4d8705373d9b1348ad35f87357699bf", null ],
+    [ "torus", "classregina_1_1LayeredLensSpace.html#a5106950b750dde99e7894722b1fd20fd", null ],
+    [ "utf8", "classregina_1_1LayeredLensSpace.html#ae34f42ab7aca350cf7b1dd6f2240a7f2", null ],
+    [ "writeName", "classregina_1_1LayeredLensSpace.html#a84f2a9a4a25a95411503705148a46291", null ],
+    [ "writeTeXName", "classregina_1_1LayeredLensSpace.html#ade1ffcc2270fdfab821b6ad55531f31b", null ],
+    [ "writeTextLong", "classregina_1_1LayeredLensSpace.html#adc54288677ea5caef65896ad25f4e95b", null ],
+    [ "writeTextShort", "classregina_1_1LayeredLensSpace.html#abebf46d908be45fa2fe20fcdfcc2a46b", null ]
+];

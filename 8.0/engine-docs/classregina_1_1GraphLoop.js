@@ -1,0 +1,28 @@
+var classregina_1_1GraphLoop =
+[
+    [ "GraphLoop", "classregina_1_1GraphLoop.html#a0c3856ed210307b537f27e912dc50377", null ],
+    [ "GraphLoop", "classregina_1_1GraphLoop.html#ace5cb5fd09cd2fdc586e1f542439046e", null ],
+    [ "GraphLoop", "classregina_1_1GraphLoop.html#ade92d7fe8a9994041593c9e74fa7958b", null ],
+    [ "GraphLoop", "classregina_1_1GraphLoop.html#a5d087f6a2404e473303e1b40173125d5", null ],
+    [ "GraphLoop", "classregina_1_1GraphLoop.html#a0bce4c4d191d5a80dbfdbc47b14a97a3", null ],
+    [ "GraphLoop", "classregina_1_1GraphLoop.html#a6a3fbc4de11ade77dad746e3460a7e55", null ],
+    [ "construct", "classregina_1_1GraphLoop.html#a7af90339fa5d16589e0e335f7b9f39bb", null ],
+    [ "detail", "classregina_1_1GraphLoop.html#ac2e81e576b58c7d8f52c252c4eb19cda", null ],
+    [ "matchingReln", "classregina_1_1GraphLoop.html#a2607f6946aac50ea7dbbc3a15b36b539", null ],
+    [ "name", "classregina_1_1GraphLoop.html#a4166982ac53cdd21e9fdbca28d811ca1", null ],
+    [ "operator<=>", "classregina_1_1GraphLoop.html#ad886c982605df3fad8172d73fb538e14", null ],
+    [ "operator=", "classregina_1_1GraphLoop.html#a0c9312d8f5bf21735f6d158050916d18", null ],
+    [ "operator=", "classregina_1_1GraphLoop.html#afd9a6376a247f3ebdd7bef64c8b50647", null ],
+    [ "operator==", "classregina_1_1GraphLoop.html#a66cf40dec993bc9aac82458755d23ecd", null ],
+    [ "sfs", "classregina_1_1GraphLoop.html#a27d583b84cda44e83ef019ec6d84bac9", null ],
+    [ "str", "classregina_1_1GraphLoop.html#a2212a7a96adf2538ea875d49a98d99ad", null ],
+    [ "structure", "classregina_1_1GraphLoop.html#ac6bc2eb25abb45bf8dd173a8b4d671bb", null ],
+    [ "swap", "classregina_1_1GraphLoop.html#ae7768e8217440fa2a398ba59cee995c5", null ],
+    [ "texName", "classregina_1_1GraphLoop.html#add2eafbd17bec7d7f383fce66b1af079", null ],
+    [ "utf8", "classregina_1_1GraphLoop.html#ae34f42ab7aca350cf7b1dd6f2240a7f2", null ],
+    [ "writeName", "classregina_1_1GraphLoop.html#a512f17cdc8c446017df43cc5b5e1cbf0", null ],
+    [ "writeStructure", "classregina_1_1GraphLoop.html#a7fae50ce222ee06dfbbb0213e12176fa", null ],
+    [ "writeTeXName", "classregina_1_1GraphLoop.html#afb5a44c81106e36eaabe1ec3089365b7", null ],
+    [ "writeTextLong", "classregina_1_1GraphLoop.html#a5b01bc348649db7222196c5a9b21a845", null ],
+    [ "writeTextShort", "classregina_1_1GraphLoop.html#aab70f9af37e9d1c46ff89531eafd7011", null ]
+];
