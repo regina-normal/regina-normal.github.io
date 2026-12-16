@@ -17,15 +17,17 @@ Over time, Regina makes changes and improvements to its C++ and Python
 interfaces.  This page explains how you will need to update your C++
 code and/or Python scripts to work with the latest version of Regina.
 <p>
-Where possible, the old classes and routines that you should no longer use
-have been kept but marked as <i>deprecated</i>.  These old deprecated
-classes and routines will be kept until the next major version
-(Regina&nbsp;8.0), so that there is a comfortable transition period where
-your old code will still work.
-<b>All of this deprecated code will be removed in Regina&nbsp;8.0</b>,
-whenever that may be.
+Where possible, old classes and routines that you should no longer use
+are kept but marked as <i>deprecated</i>.  These old deprecated
+classes and routines are typically kept until the next major version
+(Regina&nbsp;7.0, Regina&nbsp;8.0, etc.), so that there is a comfortable
+transition period where your old code will still work.
 <p>
-<b>This page only describes changes since Regina&nbsp;7.0</b>.
+<b>All of the code that is currently deprecated will be removed in
+Regina&nbsp;9.0</b>, whenever that may be.
+<p>
+<b>This page only describes changes between Regina&nbsp;7.0 and
+Regina&nbsp;8.0</b>.
 If you have older code (from 2021 or earlier), you should also read the
 separate pages on:
 <ul>
@@ -51,8 +53,8 @@ All of the old names <b>were removed in Regina&nbsp;8.0</b>.</li>
 <li>The corresponding &ldquo;flags classes&rdquo;
 (e.g., <tt>NormalAlgFlags</tt>) have also been renamed, but you should not
 need to refer to the new names explicitly.  Just combine flags bitwise, such
-as <tt>(NormalAlg::TODO&nbsp;|&nbsp;NormalAlg::TODO)</tt>, and let the
-compiler work out the type.</li>
+as <tt>(NormalAlg::VertexDD&nbsp;|&nbsp;NormalAlg::VertexViaReduced)</tt>,
+and let the compiler work out the type.</li>
 <li>Elementary moves on triangulations (e.g., Pachner moves)
 and links (e.g., Reidemeister moves) have been overhauled.  The old function
 forms <tt>moveName(&hellip;, check, perform)</tt>
