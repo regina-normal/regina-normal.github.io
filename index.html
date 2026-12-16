@@ -59,7 +59,7 @@ Updated data: 31 May 2018></h4-->
 <p class="header">
 <b>18 December 2026:</b>
 Regina 8.0 is out!
-This are a <i>lot</i> of changes under the hood.
+There are a <i>lot</i> of changes under the hood, plus many new features.
 <a href="#new">Read all about what's new</a> here!
 <p class="header">
 <b>5 March 2026:</b>
@@ -184,9 +184,9 @@ Not sure which?  Start with the App Store version (but read below).
 <tr><th class="first" colspan=2>macOS version</th>
     <th>Website download</th>
     <th>App Store</th></tr>
-<tr><td class="firstjoin">Tahoe (26)<br>
-    Sequoia (15)<br>
-    Sonoma (14)
+<tr><td class="firstjoin">Golden Gate (27)<br>
+    Tahoe (26)<br>
+    Sequoia (15)
     </td>
     <td><img srcset="osicons/os_macosx.png 1x, osicons/os_macosx@2x.png 2x" src="osicons/os_macosx.png" border=0 hspace=5></td>
     <td align="center"><a href="https://github.com/regina-normal/regina/releases/download/regina-8.0/Regina-8.0_py39.dmg">Download&nbsp;here</a></td>
@@ -230,8 +230,8 @@ App Store.</li>
 
 Regina on Windows uses a standard point-and-click installer.
 <p>
-Regina now <b>only supports 64-bit Windows</b>,
-and only on Intel/AMD64 chipsets (i.e., the <tt>x64</tt> architecture).
+Regina <b>only supports 64-bit Windows</b>,
+and <b>only on Intel/AMD64 chipsets</b> (i.e., the <tt>x64</tt> architecture).
 Most modern Windows installations are of this type,
 and this is almost certainly the version that you want.
 <p>
@@ -243,7 +243,7 @@ system (e.g., macOS or GNU/Linux).
 <tr><th class="first" colspan=2>Windows version</th>
     <th>Architectures</th>
     <th>Installer</th></tr>
-<tr><td class="firstjoin">Windows&nbsp;11<br>Windows&nbsp;10</td>
+<tr><td class="firstjoin">Windows&nbsp;11</td>
     <td><img srcset="osicons/os_win_other.png 1x, osicons/os_win_other@2x.png 2x" src="osicons/os_win_other.png" border=0 hspace=5></td>
     <td><tt>x64</tt></td>
     <td align="center"><a href="https://github.com/regina-normal/regina/releases/download/regina-8.0/Regina-8.0-x86_64.msi">Download</a></td>
@@ -276,7 +276,7 @@ which are cryptographically signed with
 You can download ready-made packages for several GNU/Linux distributions
 through Regina's online package repositorites.
 These repositories integrate with your native package manager
-(<tt>apt</tt>, <tt>dnf/yum</tt>, <tt>zypper</tt>, etc.)
+(<tt>apt</tt>, <tt>dnf</tt>, <tt>zypper</tt>, etc.)
 to help you keep Regina up-to-date automatically.
 <p>
 For instructions on setting up Regina's package repositories,
@@ -310,19 +310,19 @@ with the <a href="http://regina-rexx.sourceforge.net/">other Regina</a>).
     </tr>
 <tr><td rowspan=1 class="firstjoin">Fedora</td>
     <td rowspan=1><img srcset="osicons/os_fedora.png 1x, osicons/os_fedora@2x.png 2x" src="osicons/os_fedora.png" border=0 hspace=5></td>
-    <td>43<br>42<br>41</td>
+    <td>45<br>44<br>43</td>
     <td><tt>aarch64</tt><br><tt>x86_64</tt></td>
     <td align="center" rowspan=1><a href="install/fedora.html">Install</a></td>
     </tr>
 <tr><td rowspan=1 class="altfirstjoin">openSUSE</td>
     <td rowspan=1 class="alt"><img srcset="osicons/os_opensuse.png 1x, osicons/os_opensuse@2x.png 2x" src="osicons/os_opensuse.png" border=0 hspace=5></td>
-    <td class="alt">Leap&nbsp;16.0<br>Leap&nbsp;15.6</td>
+    <td class="alt">Leap&nbsp;16.1<br>Leap&nbsp;16.0</td>
     <td class="alt"><tt>aarch64</tt><br><tt>x86_64</tt></td>
     <td class="alt" align="center"><a href="install/opensuse.html">Install</a></td>
     </tr>
 <tr><td rowspan=1 class="firstjoin">Ubuntu</td>
     <td rowspan=1><img srcset="osicons/os_ubuntu.png 1x, osicons/os_ubuntu@2x.png 2x" src="osicons/os_ubuntu.png" border=0 hspace=5></td>
-    <td>25.10&nbsp;(questing)<br>25.04&nbsp;(plucky)<br>24.04&nbsp;LTS&nbsp;(noble)</td>
+    <td>26.10&nbsp;(stonking)<br>26.04&nbsp;LTS&nbsp;(resolute)<br>24.04&nbsp;LTS&nbsp;(noble)</td>
     <td><tt>amd64</tt><br><tt>arm64</tt></td>
     <td align="center" rowspan=1><a href="install/ubuntu.html">Install</a></td>
     </tr>
@@ -411,7 +411,7 @@ and/or operating system).  Follow the instructions link above for details.
 
 The iPad app is currently in hiatus.  It has not been updated since before the
 pandemic began, and there is a lot of rewriting to do.
-Hopefully Ben will have time to do this some time during 2025.
+Hopefully Ben will have time to do this some time during 2027.
 <!--
 The iPad app offers most of Regina's functionality (<b>now including
 Python scripting!</b>), but not all.  For
@@ -479,62 +479,54 @@ limits of what these docstrings can and cannot provide).</li>
 
 <h2><a name="new">What's new in version 8.0?</a></h2>
 <p>
-<h4>Regina 8.0</h4>
-<p>
-This is a service release to fix some important bugs, and to support
-additional build environments.  In particular:
+This is a big release with a lot of work behind it, much of which
+is behind the scenes.  The C++&nbsp;API is cleaner, and there has been a
+lot of optimisation in the core mathematical code.
 </p>
+<p>
+As with every major release (Regina&nbsp;<i>N</i>.0),
+some of the API changes break backward compatibility.
+See the <a href="api/recent.html">deprecation guide</a>
+for a detailed guide on how to update your code.
+</p>
+<h4>New Features</h4>
 <ul>
-<li>Fixes a serious (and very old) bug that occurred when triangulating
-a real boundary component.  In short, the new triangulation of the
-original boundary component could have had inconsistencies in the
-labelling of its own lower-dimensional faces.  Ideal boundaries were
-not affected.  For a detailed discussion of how this might have
-affected you, see the <a href="bugs.html#bcbuild">bugs page</a>.</li>
-<li>Fixes a bug in Katie's quadricolour search routine, which would cause
-a segfault for certain inputs.</li>
-<li>Adds a few missing Python bindings for triangulations in higher
-dimensions.</li>
+<li>Isomorphism signatures for triangulations and knot/link signatures
+    have changed, and are much improved.  Regina still supports the old
+    (first-generation) signatures; however, the new (second-generation)
+    signatures are shorter and faster to compute, offer both oriented
+    and unoriented variants for triangulations, and come in both printable
+    form (for humans) and binary form (to consume even less space).
+    There is a new command-line tool <tt>sigconvert</tt> to convert between
+    formats, and in C++&nbsp;/&nbsp;Python you can access second-generation
+    signatures via <tt>neoSig()</tt>.
+<li>You can now compute theta polynomials of knots (the Bar-Natan&nbsp;/
+    van der Veen invariant), and parity projections of virtual knots.
+<li>You can now build links from braid closures, and triangulations of
+    any orientable Seifert fibred space (not just over the 2-sphere);
+    thanks to Alex He.
+<li>For spun-normal surfaces, you can now compute Euler characteristic
+    and count boundary components; thanks again to Alex He.
+<li>Normal surfaces and hypersurfaces now use Agol-Hass-Thurston for
+    connectivity and two-sidedness testing, and for counting components
+    and boundary components.  This makes these tests fast even in the
+    presence of enormous normal coordinates.
+<li>Knots now offer census lookup, for both classical and virtual knots.
+<li>Many other smaller features and optimisations, including better
+    representations of Seifert fibred spaces (thanks to Alex He),
+    arc coordinates for normal hypersurfaces, and more.
+</ul>
+<h4>Requirements</h4>
+<ul>
+<li>Regina now requires Python&nbsp;&ge;&nbsp;3.8,
+    and requires liblzma at build time.
+<li>Added support for Tkrzw as an alternative to Tokyo Cabinet
+    and LMDB, and dropped support for QDBM.
 </ul>
 <p>
-<h4>Regina 7.4</h4>
-<p>
-In case you missed it, Regina 7.4 (August 2025) added many new features:
-<ul>
-<li>Now supports virtual knots and links, with new invariants such as
-odd writhe, arrow polynomials, affine index polynomials, and
-extended groups.</li>
-<li>Several new constructions, such as Whitehead doubles over links,
-doubling triangulations over their boundaries, and many new
-out-of-the-box example triangulations and links.</li>
-<li>Several new operations on triangulations and link diagrams, including
-improving treewidth, truncating individual vertices in 3-D, and more
-elementary moves in more dimensions.</li>
-<li>New invariants and properties for link diagrams, including Alexander
-polynomials, Seifert circles, and connected diagram components.</li>
-<li>Significantly better simplification for 4-D triangulations, including
-Rhuaidi Burke's &ldquo;up-side-down&rdquo; simplification heuristics.</li>
-<li>Text codes for link diagrams now include signed Gauss codes, plus an
-extension of Regina's knot signatures to multiple-component links.</li>
-<li>You can now lock top-dimensional simplices and/or their facets in a
-triangulation, to prevent these from being modified during operations
-such as simplification or elementary moves.  Locks are also encoded
-as part of the isomorphism signature.</li>
-<li>Gave the graphical user interface a general glow-up, and added
-initial support for multithreaded computations.</li>
-<li>The tool DGT is now called Katie, and can now work with 1-handles
-(thanks again to Rhuaidi Burke).</li>
-<li>New command-line tool regina-helper, which can do things like create
-Makefiles and run the test suite.</li>
-<li>Fixes an occasional problem where the &ldquo;try harder&rdquo; option for
-simplifying triangulations could make the user interface crash.</li>
-<li>Many, many other smaller features and optimisations.</li>
-</ul>
-<p>
-Also, the build requirements have changed: Regina now uses C++20 (not C++17),
-the GUI now requires Qt&nbsp;6.x, the API docs now require
-Doxygen&nbsp;&ge;&nbsp;1.9.2, and you no longer need
-Jansson, Popt or CppUnit.
+Finally: Regina is now licensed under GPLv3 or later (not GPLv2 or later);
+see the <a href="docs/license.html">full license text</a> for details.
+</p>
 <p>
 <i><a href="#contents">(Back to contents...)</a></i>
 
@@ -569,7 +561,7 @@ you would any other paper that you use.  A suggested form of reference is:
 <blockquote>
   Benjamin A. Burton, Ryan Budney, William Pettersson, et al.,<br>
   <i>Regina: Software for low-dimensional topology</i>,<br>
-  http://regina-normal.github.io/, 1999&ndash;2025.
+  http://regina-normal.github.io/, 1999&ndash;2026.
 </blockquote>
 
 Or, in BibTeX:
@@ -579,7 +571,7 @@ Or, in BibTeX:
     author = {Benjamin A. Burton and Ryan Budney and William Pettersson and others},
     title = {Regina: Software for low-dimensional topology},
     howpublished = {{\tt http://\allowbreak regina-normal.\allowbreak github.\allowbreak io/}},
-    year = {1999--2025}}
+    year = {1999--2026}}
 </blockquote></pre>
 
 <h4>Copying and modification</h4>
