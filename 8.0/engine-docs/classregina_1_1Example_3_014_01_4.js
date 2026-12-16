@@ -1,0 +1,28 @@
+var classregina_1_1Example_3_014_01_4 =
+[
+    [ "ball", "classregina_1_1detail_1_1ExampleBase.html#ac38adcb00f315076d194fe13aa4a6179", null ],
+    [ "ballBundle", "classregina_1_1detail_1_1ExampleBase.html#a8515893e18c358cd3aa8b90b94c86bb8", null ],
+    [ "boundarySpin", "classregina_1_1Example_3_014_01_4.html#a0ec7e355a4fe64e2f27e4aaa03b9c818", null ],
+    [ "bundleWithMonodromy", "classregina_1_1Example_3_014_01_4.html#acdbe16cd3944a8d96cc57e23ae8b1a8e", null ],
+    [ "cappellShaneson", "classregina_1_1Example_3_014_01_4.html#ac76ab467eba8677f6bc5a4137dc5dfa8", null ],
+    [ "cp2", "classregina_1_1Example_3_014_01_4.html#aa1bf45473bb5991d9d719ea7bb7b75ff", null ],
+    [ "doubleCone", "classregina_1_1detail_1_1ExampleBase.html#a4f9a6de860ebb46da55198d33cca66a8", null ],
+    [ "fourSphere", "classregina_1_1Example_3_014_01_4.html#a7a7f7c8d782fe24612b9b3e366bf32a3", null ],
+    [ "fourTorus", "classregina_1_1Example_3_014_01_4.html#aba1762994881e9105791ac8d45781085", null ],
+    [ "iBundle", "classregina_1_1Example_3_014_01_4.html#ac16fe81982c55c4b77baaca2fd53c231", null ],
+    [ "k3", "classregina_1_1Example_3_014_01_4.html#a6fd10ccb3e2578b1224bc3a9f726cc5c", null ],
+    [ "rp4", "classregina_1_1Example_3_014_01_4.html#a5608171aea0f48a889a61c7244644189", null ],
+    [ "s1Bundle", "classregina_1_1Example_3_014_01_4.html#a4705a1b71f091b4cd2960d837be18020", null ],
+    [ "s2xs2", "classregina_1_1Example_3_014_01_4.html#a2730e8639a34cb047716ffe9b2edc77b", null ],
+    [ "s2xs2Twisted", "classregina_1_1Example_3_014_01_4.html#a658994a199eceea8ed78afb52d7144e5", null ],
+    [ "s3xs1", "classregina_1_1Example_3_014_01_4.html#a5c98f78d2243ac4d0df0550955694cad", null ],
+    [ "s3xs1Twisted", "classregina_1_1Example_3_014_01_4.html#afe3e6b5444e192aa4194bf6df8320d94", null ],
+    [ "simplicialFourSphere", "classregina_1_1Example_3_014_01_4.html#a26c4c9449b2dbb7ebd5b9f50cf3bac60", null ],
+    [ "simplicialSphere", "classregina_1_1detail_1_1ExampleBase.html#ab2e7377ed7e4b73bc0d3c8f0cfcb72bf", null ],
+    [ "singleCone", "classregina_1_1detail_1_1ExampleBase.html#ade0e5cff6236867af8f2c3e0b131c350", null ],
+    [ "sphere", "classregina_1_1detail_1_1ExampleBase.html#a1cc523e0567156cc1a5d0f28a3e46249", null ],
+    [ "sphereBundle", "classregina_1_1detail_1_1ExampleBase.html#a637a0b3b9fc531176bc7acede3e83a88", null ],
+    [ "spun", "classregina_1_1Example_3_014_01_4.html#a427fb4a36c63fd55b9bf1006bbc59545", null ],
+    [ "twistedBallBundle", "classregina_1_1detail_1_1ExampleBase.html#a724c7fb44d734f2d85e146523ba9052a", null ],
+    [ "twistedSphereBundle", "classregina_1_1detail_1_1ExampleBase.html#a70bad365e85d71413bd37902f3c586b7", null ]
+];

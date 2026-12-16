@@ -1,0 +1,28 @@
+var classregina_1_1PlugTriSolidTorus =
+[
+    [ "PlugTriSolidTorus", "classregina_1_1PlugTriSolidTorus.html#aeb7f224e88a46d80e7441219b9bd3e28", null ],
+    [ "chain", "classregina_1_1PlugTriSolidTorus.html#a3aac1bec38370fd66ef094926d691483", null ],
+    [ "chainType", "classregina_1_1PlugTriSolidTorus.html#add25d2ffd7fb549ababf0733f18041c2", null ],
+    [ "core", "classregina_1_1PlugTriSolidTorus.html#ab0d6069b0832a167da36842f4fee138b", null ],
+    [ "detail", "classregina_1_1PlugTriSolidTorus.html#ac2e81e576b58c7d8f52c252c4eb19cda", null ],
+    [ "equatorType", "classregina_1_1PlugTriSolidTorus.html#a43c1dcd8b4e1181fe0481f35b1aff83b", null ],
+    [ "name", "classregina_1_1PlugTriSolidTorus.html#a85b823532c23c44f4f097cd7ef0b8581", null ],
+    [ "operator=", "classregina_1_1PlugTriSolidTorus.html#a847b592e08ca142ea5c04a42b01f8c38", null ],
+    [ "operator==", "classregina_1_1PlugTriSolidTorus.html#a613a2716cde5d761a0028d768e8a63f6", null ],
+    [ "recognise", "classregina_1_1PlugTriSolidTorus.html#a7efd1221f1fe7c76f7c3f35f86ce5a35", null ],
+    [ "recognise", "classregina_1_1PlugTriSolidTorus.html#adb4633d106e451c9651edd59e48c51cd", null ],
+    [ "recognise", "classregina_1_1PlugTriSolidTorus.html#a9c43bb4de89526eb78f5e57220abf95c", null ],
+    [ "str", "classregina_1_1PlugTriSolidTorus.html#a2212a7a96adf2538ea875d49a98d99ad", null ],
+    [ "swap", "classregina_1_1PlugTriSolidTorus.html#ae2f43fdeb70c02c1b0a5ff2166e399cd", null ],
+    [ "texName", "classregina_1_1PlugTriSolidTorus.html#ab4d8705373d9b1348ad35f87357699bf", null ],
+    [ "utf8", "classregina_1_1PlugTriSolidTorus.html#ae34f42ab7aca350cf7b1dd6f2240a7f2", null ],
+    [ "writeName", "classregina_1_1PlugTriSolidTorus.html#aa27a31769dc0cf343b6afbe0404a3e6d", null ],
+    [ "writeTeXName", "classregina_1_1PlugTriSolidTorus.html#a7226b720bac9b0f88339377bb9fcc93a", null ],
+    [ "writeTextLong", "classregina_1_1PlugTriSolidTorus.html#a62026c61dc76949cc5ce03dea53f70b0", null ],
+    [ "writeTextShort", "classregina_1_1PlugTriSolidTorus.html#abebf46d908be45fa2fe20fcdfcc2a46b", null ],
+    [ "CHAIN_MAJOR", "classregina_1_1PlugTriSolidTorus.html#afba45d3fb43fb2840d5d8b37d03b4d1d", null ],
+    [ "CHAIN_MINOR", "classregina_1_1PlugTriSolidTorus.html#a2e1f02bb86803cb422f25ebe095f6f1b", null ],
+    [ "CHAIN_NONE", "classregina_1_1PlugTriSolidTorus.html#a7772cbe8a4f23d4a54316b5584ddca58", null ],
+    [ "EQUATOR_MAJOR", "classregina_1_1PlugTriSolidTorus.html#acf918681d0547fd26590bfaf5b5454b8", null ],
+    [ "EQUATOR_MINOR", "classregina_1_1PlugTriSolidTorus.html#a90469ca8ccd3e790de350f23aef82422", null ]
+];

@@ -1,0 +1,28 @@
+var classregina_1_1GraphPair =
+[
+    [ "GraphPair", "classregina_1_1GraphPair.html#a45809f48c5b7d292598325a389157c6c", null ],
+    [ "GraphPair", "classregina_1_1GraphPair.html#ae829102795582f554d3ebb8259ccbc68", null ],
+    [ "GraphPair", "classregina_1_1GraphPair.html#a2b0e529f4365f5d447593c0194f9a613", null ],
+    [ "GraphPair", "classregina_1_1GraphPair.html#ab839110646bed1a435b9fe7950514b74", null ],
+    [ "GraphPair", "classregina_1_1GraphPair.html#a8d487d1973496ccd31259c5fafbe13dc", null ],
+    [ "GraphPair", "classregina_1_1GraphPair.html#a0a7cf8ff1f14a478ada8193343497ac0", null ],
+    [ "construct", "classregina_1_1GraphPair.html#a7af90339fa5d16589e0e335f7b9f39bb", null ],
+    [ "detail", "classregina_1_1GraphPair.html#ac2e81e576b58c7d8f52c252c4eb19cda", null ],
+    [ "matchingReln", "classregina_1_1GraphPair.html#a2536896983d3901423486e38ec34c11f", null ],
+    [ "name", "classregina_1_1GraphPair.html#a4166982ac53cdd21e9fdbca28d811ca1", null ],
+    [ "operator<=>", "classregina_1_1GraphPair.html#a645a9c3f80ccc00bf718c1b13cd41ab6", null ],
+    [ "operator=", "classregina_1_1GraphPair.html#acf601f2cbbc01a2731a9713c6c035cb6", null ],
+    [ "operator=", "classregina_1_1GraphPair.html#aaa38dde4b5fe7999bc84aef04576961b", null ],
+    [ "operator==", "classregina_1_1GraphPair.html#acd1514eabe0544e54105aa9761438a4b", null ],
+    [ "sfs", "classregina_1_1GraphPair.html#acc0d787b77c643cd4e16d0528368aa60", null ],
+    [ "str", "classregina_1_1GraphPair.html#a2212a7a96adf2538ea875d49a98d99ad", null ],
+    [ "structure", "classregina_1_1GraphPair.html#ac6bc2eb25abb45bf8dd173a8b4d671bb", null ],
+    [ "swap", "classregina_1_1GraphPair.html#ad3c08ad257dfbefd87b7b7a847b08f33", null ],
+    [ "texName", "classregina_1_1GraphPair.html#add2eafbd17bec7d7f383fce66b1af079", null ],
+    [ "utf8", "classregina_1_1GraphPair.html#ae34f42ab7aca350cf7b1dd6f2240a7f2", null ],
+    [ "writeName", "classregina_1_1GraphPair.html#ab41a2da675bee615e5d4de97f0417309", null ],
+    [ "writeStructure", "classregina_1_1GraphPair.html#a7fae50ce222ee06dfbbb0213e12176fa", null ],
+    [ "writeTeXName", "classregina_1_1GraphPair.html#a233e2d55b5dcba29b597c19fb2dfbd74", null ],
+    [ "writeTextLong", "classregina_1_1GraphPair.html#a5b01bc348649db7222196c5a9b21a845", null ],
+    [ "writeTextShort", "classregina_1_1GraphPair.html#aab70f9af37e9d1c46ff89531eafd7011", null ]
+];

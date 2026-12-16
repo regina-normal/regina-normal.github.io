@@ -1,0 +1,191 @@
+<html><head><title>sigconvert</title><link rel="stylesheet" href="kde-default.css" type="text/css"><meta name="generator" content="DocBook XSL Stylesheets V1.67.2"><meta name="keywords" content="Qt, Regina, topology, 3-manifolds, 4-manifolds, knots, links, triangulations, normal surfaces, angle structures"><link rel="start" href="index.html" title="The Regina 8.0 Handbook"><link rel="up" href="utils.html" title="Appendix B. Command Line: Specialised Utilities"><link rel="prev" href="man-sigcensus.html" title="sigcensus"><link rel="next" href="man-tricensus.html" title="tricensus"><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><meta name="GENERATOR" content="KDE XSL Stylesheet V1.13 using libxslt"></head><body><div id="content" bgcolor="white" text="black" link="#0000FF" vlink="#840084" alink="#0000FF"><table border="0" cellpadding="0" cellspacing="0" width="100%"><tr class="header"><td colspan="2"> </td></tr><tr id="logo"><td valign="top"><a href="http://regina-normal.github.io/"><img src="regina_logo.png" alt="Regina - Software for low-dimensional topology" width="246" height="79" border="0"></a></td><td valign="middle" align="center" id="location"><h1>sigconvert</h1></td></tr></table><table width="100%" class="header"><tbody><tr><td align="left" class="navLeft" width="33%"><a accesskey="p" href="man-sigcensus.html">Prev</a></td><td align="center" class="navCenter" width="34%">Command Line: Specialised Utilities</td><td align="right" class="navRight" width="33%"> 
+		      <a accesskey="n" href="man-tricensus.html">Next</a></td></tr></tbody></table><div id="contentBody"><div class="refentry" lang="en"><a name="man-sigconvert"></a><div class="titlepage"></div><div class="refnamediv"><h2>Name</h2><p>sigconvert — Convert between generations of isomorphism signature or
+    knot/link signature</p></div><div class="refsynopsisdiv"><h2>Synopsis</h2><div class="cmdsynopsis"><p><span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="command"><span><strong class="command">sigconvert</strong></span></span> [[<span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">-k, --knot</code></span>] |  [<span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">-2, --dim2</code></span>] |  [<span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">-3, --dim3</code></span>] |  [<span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">-4, --dim4</code></span>] |  [<span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">-d, --dim=</code></span><span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="replaceable"><em class="replaceable"><code>dimension</code></em></span>]] [<span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">-g, --gen=</code></span><span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="replaceable"><em class="replaceable"><code>generation</code></em></span>] [<span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">--</code></span>] {{<span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="replaceable"><em class="replaceable"><code>signature</code></em></span>...} |  {<span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">-</code></span>}}</p></div><div class="cmdsynopsis"><p><span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="command"><span><strong class="command">sigconvert</strong></span></span> {{<span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">-v, --version</code></span>} |  {<span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">-?, --help</code></span>}}</p></div></div><div class="refsect1" lang="en"><a name="id9012"></a><h2>Description</h2><p>
+    Converts between first-generation and second-generation isomorphism
+    signatures for triangulations, or between first-generation and
+    second-generation knot/link signatures.
+   </p><p>
+    In <span class="application">Regina</span>, triangulations and knot/link diagrams are often represented
+    using <em class="firstterm">isomorphism signatures</em> and
+    <em class="firstterm">knot/link signatures</em> respectively.
+    These signatures are short pieces of text that identify a triangulation
+    or link diagram uniquely up to combinatorial isomorphism (which for
+    triangulations includes relabellings of top-dimensional simplices and
+    their vertices, and for knot/link diagrams includes relabellings of
+    crossings as well as various rotation/reflection/reversal operations).
+   </p><p>
+    The format of these signatures changed in <span class="application">Regina</span> 8.0.
+    The old signatures, used in <span class="application">Regina</span> ≤ 7.x, are called
+    <em class="firstterm">first-generation</em> signatures.
+    The new signatures, introduced in <span class="application">Regina</span> 8.0, are called
+    <em class="firstterm">second-generation</em> signatures.
+    Second-generation signatures are smaller, often faster to compute, and are
+    recommended for use in new projects.
+    Nowadays you should only use first-generation signatures if you need to
+    maintain compatibility with older versions of <span class="application">Regina</span>.
+   </p><p>
+    The purpose of <span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="command"><span><strong class="command">sigconvert</strong></span></span> is simply to convert
+    between these two formats.  It will take a list of signatures as
+    input, convert them to the requested format (second-generation by default,
+    or first-generation if you pass <span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">--gen=1</code></span>), and write the
+    converted signatures to standard output, each on a separate line.
+   </p><p>
+    The input signatures are assumed to represent 3-dimensional triangulations
+    unless one of the other link or dimension options is passed
+    (<span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">--knot</code></span>, <span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">--dim2</code></span>,
+    <span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">--dim4</code></span>, or <span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">--dim=...</code></span>).
+    Your input may include first-generation signatures, second-generation
+    signatures, or a mix of both.
+   </p><p>
+    Note that, although second-generation signatures can optionally encode
+    orientation, this tool will always output <span class="emphasis"><em>unoriented</em></span>
+    signatures (since first-generation signatures did not encode orientation
+    at all).  A side-effect is that, if you need to “unorient” a
+    second-generation signature, you can simply run it through this tool
+    (as shown in the last example below).
+   </p><p>
+    There are two ways to provide the input signatures.
+    The simplest way is to pass them as command-line arguments.
+    Alternatively (for example, if you have a large number of signatures to
+    convert), you can pass a dash (<span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">-</code></span>)
+    on the command-line instead, which will instruct
+    <span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="command"><span><strong class="command">sigconvert</strong></span></span> to read the
+    input signatures from standard input (one per line).
+    Both methods are illustrated in the examples below.
+   </p><div class="tip" style="margin-left: 0.5in; margin-right: 0.5in;"><h3 class="title">Tip</h3><p>
+     Very large triangulations or links have signatures that begin with a dash
+     (<code class="literal">-</code>).  Such signatures could be mistaken for options
+     when passing them on the command line.  To avoid this, you can pass the
+     special option <span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">--</code></span> immediately before the signatures:
+     this indicates that all command-line options have finished,
+     and whatever comes next should be treated as input signatures.
+    </p><pre class="screen">
+    <code class="prompt">example$</code> <strong class="userinput"><code>sigconvert -- -b-LLvALwvM...</code></strong>
+</pre></div></div><div class="refsect1" lang="en"><a name="id9046"></a><h2>Options</h2><div class="variablelist"><dl><dt><span class="term"><span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">-k, --knot</code></span></span></dt><dd><p>
+       Indicates that the input signatures represent knots or links.
+      </p></dd><dt><span class="term"><span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">-2, --dim2</code></span></span></dt><dd><p>
+       Indicates that the input signatures represent 2-dimensional
+       triangulations.
+      </p></dd><dt><span class="term"><span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">-3, --dim3</code></span> (default)</span></dt><dd><p>
+       Indicates that the input signatures represent 3-dimensional
+       triangulations.
+      </p><p>
+       This is the default if none of the arguments
+       <span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">--knot</code></span>,
+       <span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">--dim2</code></span>, <span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">--dim3</code></span>,
+       <span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">--dim4</code></span>,
+       or <span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">--dim=...</code></span> are passed.
+      </p></dd><dt><span class="term"><span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">-4, --dim4</code></span></span></dt><dd><p>
+       Indicates that the input signatures represent 4-dimensional
+       triangulations.
+      </p></dd><dt><span class="term"><span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">-d,
+      --dim=</code></span><span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="replaceable"><em class="replaceable"><code>dimension</code></em></span></span></dt><dd><p>
+       Indicates that the input signatures represent triangulations of the
+       given dimension.  Here you can pass any dimension supported by
+       <span class="application">Regina</span> (including higher dimensions ≥ 5).
+      </p><p>
+       If none of the arguments <span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">--knot</code></span>,
+       <span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">--dim2</code></span>, <span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">--dim3</code></span>,
+       <span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">--dim4</code></span> or <span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">--dim=...</code></span>
+       are passed, then the default is to assume triangulations of
+       dimension 3.
+      </p></dd><dt><span class="term"><span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">-g, --gen=</code></span><span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="replaceable"><em class="replaceable"><code>generation</code></em></span></span></dt><dd><p>
+       Indicates whether to output first-generation signatures or
+       second-generation signatures.
+      </p><p>
+       The default is to output second-generation signatures.
+      </p></dd><dt><span class="term"><span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">--</code></span></span></dt><dd><p>
+       Indicates that all other options have finished, and whatever comes
+       next on the command line should be treated as the input signatures.
+      </p><p>
+       This is useful when you have a signature that begins with a dash,
+       to avoid confusing your input signature with a regular command line
+       option.
+      </p></dd><dt><span class="term"><span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">-v, --version</code></span></span></dt><dd><p>Show which version of <span class="application">Regina</span> is being used, and exit
+      immediately.</p></dd><dt><span class="term"><span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="option"><code class="option">-?, --help</code></span></span></dt><dd><p>Display brief usage information, and exit immediately.</p></dd></dl></div></div><div class="refsect1" lang="en"><a name="id9112"></a><h2>Examples</h2><p>
+    The following example converts back and forth between 3-dimensional
+    isomorphism signature formats for the figure eight knot complement.
+    Here the first-generation signature is
+    <code class="literal">cPcbbbiht</code>, and the second-generation
+    signature is <code class="literal">cV6cqb</code>:
+   </p><pre class="screen">
+    <code class="prompt">example$</code> <strong class="userinput"><code>sigconvert cPcbbbiht</code></strong>
+    cV6cqb
+    <code class="prompt">example$</code> <strong class="userinput"><code>sigconvert -g1 cV6cqb</code></strong>
+    cPcbbbiht
+    <code class="prompt">example$</code>
+</pre><p>
+    The next example converts knot/link signatures from first-generation
+    to second-generation, for both the Whitehead link and the Borromean rings:
+   </p><pre class="screen">
+    <code class="prompt">example$</code> <strong class="userinput"><code>sigconvert -k fabcadefbcedvfpd gabcdgaecfgbfdeLwto</code></strong>
+    f3q7Gko
+    gVc1JwUJ
+    <code class="prompt">example$</code>
+</pre><p>
+    Suppose you have a file <code class="filename">sigs.txt</code> containing
+    first-generation 3-dimensional isomorphism signatures (one per line).
+    For instance, you might have obtained this from running
+    <code class="literal">tricensus --sigs</code> using an older version of <span class="application">Regina</span>.
+    To convert these into second-generation signatures, you can instruct
+    <span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="command"><span><strong class="command">sigconvert</strong></span></span> to use standard input:
+   </p><pre class="screen">
+    <code class="prompt">example$</code> <strong class="userinput"><code>cat sigs.txt</code></strong>
+    eLAkbcbddhhwhr
+    eLAkbcbddhhwqj
+    eLAkbcbddhxwqs
+    ...
+    <code class="prompt">example$</code> <strong class="userinput"><code>cat sigs.txt | sigconvert -</code></strong>
+    epAA3aaGi
+    ehrBRr4cl
+    ehrBRrici
+    ...
+    <code class="prompt">example$</code>
+</pre><p>
+    Our last example concerns orientation.  As discussed above,
+    second-generation signatures can optionally encode orientation; however,
+    <span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="command"><span><strong class="command">sigconvert</strong></span></span> will always output unoriented signatures.
+    The example below illustrates: (i) creating two lens spaces in
+    <span class="application">Python</span> with opposite orientations, (ii) computing their oriented
+    signatures (<code class="literal">bNjc</code> and <code class="literal">bNld</code>),
+    and then (iii) using <span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="command"><span><strong class="command">sigconvert</strong></span></span> to
+    “unorient” the signatures (whereupon the two signatures become
+    identical).
+   </p><pre class="screen">
+    <code class="prompt">example$</code> <strong class="userinput"><code>regina-python</code></strong>
+    Regina 8.0
+    Software for low-dimensional topology
+    Copyright (c) 1999-2026, The Regina development team
+    &gt;&gt;&gt; x = Example3.lens(4,1)
+    &gt;&gt;&gt; y = Example3.lens(4,1)
+    &gt;&gt;&gt; y.reflect()
+    &gt;&gt;&gt; print(x.neoSig(True)) # True -&gt; oriented signature
+    bNjc
+    &gt;&gt;&gt; print(y.neoSig(True)) # True -&gt; oriented signature
+    bNld
+    &gt;&gt;&gt;
+    <code class="prompt">example$</code> <strong class="userinput"><code>sigconvert bNjc bNld</code></strong>
+    bNjc
+    bNjc
+    <code class="prompt">example$</code>
+</pre></div><div class="refsect1" lang="en"><a name="id9151"></a><h2><span class="application">macOS</span> Users</h2><p>
+    If you downloaded a drag-and-drop app bundle, this utility is
+    shipped inside it.  If you dragged <span class="application">Regina</span> to the main
+    <span xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" class="guiitem"><span class="guilabel">Applications</span></span> folder, you can run it as
+    <code class="literal">/Applications/Regina.app/Contents/MacOS/sigconvert</code>.
+   </p></div><div class="refsect1" lang="en"><a name="id9158"></a><h2><span class="application">Windows</span> Users</h2><p>
+    The command-line utilities are installed beneath the
+    <code class="filename">Program Files</code> directory; on some
+    machines this directory is called
+    <code class="filename">Program Files (x86)</code>.
+    You can start this utility by running
+    <code class="literal">c:\Program Files\Regina\Regina 8.0\bin\sigconvert.exe</code>.
+   </p></div><div class="refsect1" lang="en"><a name="id9165"></a><h2>See Also</h2><p>
+    <a href="man-regina-gui.html" title="regina-gui">regina-gui</a>.
+   </p></div><div class="refsect1" lang="en"><a name="id9169"></a><h2>Author</h2><p>
+    This utility was written by Benjamin Burton
+    <code class="email">&lt;<a href="mailto:bab@maths.uq.edu.au">bab@maths.uq.edu.au</a>&gt;</code>.
+    Many people have been involved in the development
+   of <span class="application">Regina</span>; see the <a href="credits.html#acknowledgements" title="Acknowledgements">acknowledgements
+   page</a> for a full list of credits.
+   </p></div></div></div><table width="100%" class="bottom-nav"><tr><td width="33%" align="left" valign="top" class="navLeft"><a href="man-sigcensus.html">Prev</a></td><td width="34%" align="center" valign="top" class="navCenter"><a href="index.html">Contents</a></td><td width="33%" align="right" valign="top" class="navRight"><a href="man-tricensus.html">Next</a></td></tr><tr><td width="33%" align="left" class="navLeft">sigcensus </td><td width="34%" align="center" class="navCenter"><a href="utils.html">Up</a></td><td width="33%" align="right" class="navRight"> tricensus</td></tr></table></div></body></html>

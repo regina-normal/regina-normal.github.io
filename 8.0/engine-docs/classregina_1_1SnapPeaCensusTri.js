@@ -1,0 +1,26 @@
+var classregina_1_1SnapPeaCensusTri =
+[
+    [ "SnapPeaCensusTri", "classregina_1_1SnapPeaCensusTri.html#a5a9191dc40d591526362b27424d8cf87", null ],
+    [ "detail", "classregina_1_1SnapPeaCensusTri.html#ac2e81e576b58c7d8f52c252c4eb19cda", null ],
+    [ "index", "classregina_1_1SnapPeaCensusTri.html#a8adcc36598498407b2b6eacbb9cf21ae", null ],
+    [ "name", "classregina_1_1SnapPeaCensusTri.html#a85b823532c23c44f4f097cd7ef0b8581", null ],
+    [ "operator=", "classregina_1_1SnapPeaCensusTri.html#a7c7ab1e0a0ccf0c660ad054b92a6c5c8", null ],
+    [ "operator==", "classregina_1_1SnapPeaCensusTri.html#a2ba8c9b131485a0771c6027d12ffac66", null ],
+    [ "recognise", "classregina_1_1SnapPeaCensusTri.html#ac5378c50d1f9bfdcfaf2261638c7514f", null ],
+    [ "recognise", "classregina_1_1SnapPeaCensusTri.html#adb4633d106e451c9651edd59e48c51cd", null ],
+    [ "recognise", "classregina_1_1SnapPeaCensusTri.html#a9c43bb4de89526eb78f5e57220abf95c", null ],
+    [ "section", "classregina_1_1SnapPeaCensusTri.html#a17cbcc61d020779e77970ed6399ec925", null ],
+    [ "str", "classregina_1_1SnapPeaCensusTri.html#a2212a7a96adf2538ea875d49a98d99ad", null ],
+    [ "swap", "classregina_1_1SnapPeaCensusTri.html#a1908abd450e5f9863ef5ce553957b47b", null ],
+    [ "texName", "classregina_1_1SnapPeaCensusTri.html#ab4d8705373d9b1348ad35f87357699bf", null ],
+    [ "utf8", "classregina_1_1SnapPeaCensusTri.html#ae34f42ab7aca350cf7b1dd6f2240a7f2", null ],
+    [ "writeName", "classregina_1_1SnapPeaCensusTri.html#a6f23d7f85735bbb21b992b7fc663fb85", null ],
+    [ "writeTeXName", "classregina_1_1SnapPeaCensusTri.html#abef383f2ee72e7b3d843838086f75fe4", null ],
+    [ "writeTextLong", "classregina_1_1SnapPeaCensusTri.html#a2740a0f601924e6cea38b408de4215e5", null ],
+    [ "writeTextShort", "classregina_1_1SnapPeaCensusTri.html#abebf46d908be45fa2fe20fcdfcc2a46b", null ],
+    [ "SEC_5", "classregina_1_1SnapPeaCensusTri.html#a8b12d024196f0302b0d7f35e93af2a43", null ],
+    [ "SEC_6_NOR", "classregina_1_1SnapPeaCensusTri.html#a9da2c91d1d8a60e415baa6931a57ffaa", null ],
+    [ "SEC_6_OR", "classregina_1_1SnapPeaCensusTri.html#aea329f38a55a45c81dd22bcbe0267564", null ],
+    [ "SEC_7_NOR", "classregina_1_1SnapPeaCensusTri.html#a03c5acf7aef1c2e50154b4f4ab18cc36", null ],
+    [ "SEC_7_OR", "classregina_1_1SnapPeaCensusTri.html#a83cb4465931bb24e848be6f55a1bd028", null ]
+];

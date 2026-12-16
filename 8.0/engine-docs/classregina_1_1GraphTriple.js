@@ -1,0 +1,27 @@
+var classregina_1_1GraphTriple =
+[
+    [ "GraphTriple", "classregina_1_1GraphTriple.html#a4f93c3865ebe47267fc338c7fd08be7d", null ],
+    [ "GraphTriple", "classregina_1_1GraphTriple.html#a9f5a7f1f53c1d2c776398b47fa316d83", null ],
+    [ "GraphTriple", "classregina_1_1GraphTriple.html#a34652d8f69d1212c946c164c502ddb0b", null ],
+    [ "GraphTriple", "classregina_1_1GraphTriple.html#a8c0e5b7eb1e712f516d9f461d748bdf8", null ],
+    [ "centre", "classregina_1_1GraphTriple.html#aca0efe81003208ff320439ca754175ad", null ],
+    [ "construct", "classregina_1_1GraphTriple.html#a7af90339fa5d16589e0e335f7b9f39bb", null ],
+    [ "detail", "classregina_1_1GraphTriple.html#ac2e81e576b58c7d8f52c252c4eb19cda", null ],
+    [ "end", "classregina_1_1GraphTriple.html#a4168bf67476715a1ab6afd8243daa7bb", null ],
+    [ "matchingReln", "classregina_1_1GraphTriple.html#afeb6f89ae0521582c9e7aaab3376ae80", null ],
+    [ "name", "classregina_1_1GraphTriple.html#a4166982ac53cdd21e9fdbca28d811ca1", null ],
+    [ "operator<=>", "classregina_1_1GraphTriple.html#a9a8fadc7297627befa43633194132eb4", null ],
+    [ "operator=", "classregina_1_1GraphTriple.html#aeba8312b5da35d82ea28f0313bc3ebd1", null ],
+    [ "operator=", "classregina_1_1GraphTriple.html#a8b3bd4391825cf63135eb3f9b5b2598c", null ],
+    [ "operator==", "classregina_1_1GraphTriple.html#a88ed2b255ab0d495632c81820e2bb807", null ],
+    [ "str", "classregina_1_1GraphTriple.html#a2212a7a96adf2538ea875d49a98d99ad", null ],
+    [ "structure", "classregina_1_1GraphTriple.html#ac6bc2eb25abb45bf8dd173a8b4d671bb", null ],
+    [ "swap", "classregina_1_1GraphTriple.html#a00216d365d737bd03a67c25c888cafaa", null ],
+    [ "texName", "classregina_1_1GraphTriple.html#add2eafbd17bec7d7f383fce66b1af079", null ],
+    [ "utf8", "classregina_1_1GraphTriple.html#ae34f42ab7aca350cf7b1dd6f2240a7f2", null ],
+    [ "writeName", "classregina_1_1GraphTriple.html#ae242bdd95d4a89470c253a26f042d2af", null ],
+    [ "writeStructure", "classregina_1_1GraphTriple.html#a7fae50ce222ee06dfbbb0213e12176fa", null ],
+    [ "writeTeXName", "classregina_1_1GraphTriple.html#a298411f234a421d1e7dd6718378285d8", null ],
+    [ "writeTextLong", "classregina_1_1GraphTriple.html#a5b01bc348649db7222196c5a9b21a845", null ],
+    [ "writeTextShort", "classregina_1_1GraphTriple.html#aab70f9af37e9d1c46ff89531eafd7011", null ]
+];

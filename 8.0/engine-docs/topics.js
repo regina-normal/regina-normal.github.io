@@ -1,0 +1,28 @@
+var topics =
+[
+    [ "Algebraic Structures", "group__algebra.html", "group__algebra" ],
+    [ "Angle Structures", "group__angle.html", "group__angle" ],
+    [ "Census of Triangulations", "group__census.html", "group__census" ],
+    [ "Concepts", "group__concepts.html", "group__concepts" ],
+    [ "Engine Structure", "group__engine.html", "group__engine" ],
+    [ "Vertex Enumeration", "group__enumerate.html", "group__enumerate" ],
+    [ "File I/O", "group__file.html", "group__file" ],
+    [ "Foreign File Formats", "group__foreign.html", "group__foreign" ],
+    [ "Normal Hypersurfaces", "group__hypersurface.html", "group__hypersurface" ],
+    [ "Knots and Links", "group__link.html", "group__link" ],
+    [ "Standard Manifolds", "group__manifold.html", "group__manifold" ],
+    [ "Mathematical Support", "group__maths.html", "group__maths" ],
+    [ "Basic Packet Types", "group__packet.html", "group__packet" ],
+    [ "Progress Tracking", "group__progress.html", "group__progress" ],
+    [ "SnapPea Triangulations", "group__snappea.html", "group__snappea" ],
+    [ "Splitting Surfaces", "group__split.html", "group__split" ],
+    [ "Standard Triangulations and Subcomplexes", "group__subcomplex.html", "group__subcomplex" ],
+    [ "Normal Surfaces", "group__surface.html", "group__surface" ],
+    [ "Treewidth", "group__treewidth.html", "group__treewidth" ],
+    [ "2-Manifold Triangulations", "group__dim2.html", "group__dim2" ],
+    [ "3-Manifold Triangulations", "group__dim3.html", "group__dim3" ],
+    [ "4-Manifold Triangulations", "group__dim4.html", "group__dim4" ],
+    [ "Triangulations", "group__triangulation.html", "group__triangulation" ],
+    [ "Implementation details", "group__detail.html", "group__detail" ],
+    [ "Miscellaneous Utilities", "group__utilities.html", "group__utilities" ]
+];

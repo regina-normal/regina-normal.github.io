@@ -1,0 +1,27 @@
+var classregina_1_1SimpleSurfaceBundle =
+[
+    [ "SimpleSurfaceBundle", "classregina_1_1SimpleSurfaceBundle.html#a375715fa3d04663ab3cdc3a259ab3bd9", null ],
+    [ "SimpleSurfaceBundle", "classregina_1_1SimpleSurfaceBundle.html#affe1d7916095b2ac8fad9ccaca672839", null ],
+    [ "construct", "classregina_1_1SimpleSurfaceBundle.html#a74e2089ed16776b50d5a79f85ed26e0e", null ],
+    [ "detail", "classregina_1_1SimpleSurfaceBundle.html#ac2e81e576b58c7d8f52c252c4eb19cda", null ],
+    [ "detail", "classregina_1_1SimpleSurfaceBundle.html#ac2e81e576b58c7d8f52c252c4eb19cda", null ],
+    [ "name", "classregina_1_1SimpleSurfaceBundle.html#a4166982ac53cdd21e9fdbca28d811ca1", null ],
+    [ "operator=", "classregina_1_1SimpleSurfaceBundle.html#a733704d604920d95ac5f9b3d67d16568", null ],
+    [ "operator==", "classregina_1_1SimpleSurfaceBundle.html#a9b5486c515b1ed76d9295bd9aca904a0", null ],
+    [ "str", "classregina_1_1SimpleSurfaceBundle.html#a2212a7a96adf2538ea875d49a98d99ad", null ],
+    [ "str", "classregina_1_1SimpleSurfaceBundle.html#a2212a7a96adf2538ea875d49a98d99ad", null ],
+    [ "structure", "classregina_1_1SimpleSurfaceBundle.html#ac6bc2eb25abb45bf8dd173a8b4d671bb", null ],
+    [ "swap", "classregina_1_1SimpleSurfaceBundle.html#ac3c749c84397ed716ca220e4199abf0c", null ],
+    [ "texName", "classregina_1_1SimpleSurfaceBundle.html#add2eafbd17bec7d7f383fce66b1af079", null ],
+    [ "type", "classregina_1_1SimpleSurfaceBundle.html#a919f1bb75e707dffcc4448eee8aba0d1", null ],
+    [ "utf8", "classregina_1_1SimpleSurfaceBundle.html#ae34f42ab7aca350cf7b1dd6f2240a7f2", null ],
+    [ "utf8", "classregina_1_1SimpleSurfaceBundle.html#ae34f42ab7aca350cf7b1dd6f2240a7f2", null ],
+    [ "writeName", "classregina_1_1SimpleSurfaceBundle.html#af8cc376085dddaf66a224e4c8069915f", null ],
+    [ "writeStructure", "classregina_1_1SimpleSurfaceBundle.html#a7fae50ce222ee06dfbbb0213e12176fa", null ],
+    [ "writeTeXName", "classregina_1_1SimpleSurfaceBundle.html#a63cd14d294edb405e2dfcf49b6c592cf", null ],
+    [ "writeTextLong", "classregina_1_1SimpleSurfaceBundle.html#a5b01bc348649db7222196c5a9b21a845", null ],
+    [ "writeTextShort", "classregina_1_1SimpleSurfaceBundle.html#aab70f9af37e9d1c46ff89531eafd7011", null ],
+    [ "RP2xS1", "classregina_1_1SimpleSurfaceBundle.html#a4d214c8b22785ab3fb73b2103a3d1b76", null ],
+    [ "S2xS1", "classregina_1_1SimpleSurfaceBundle.html#acd333dee7495c46ac6e3a6da0f5102b6", null ],
+    [ "S2xS1_TWISTED", "classregina_1_1SimpleSurfaceBundle.html#a2fb5f5c51ac41df6f62e7e29ca12c45f", null ]
+];

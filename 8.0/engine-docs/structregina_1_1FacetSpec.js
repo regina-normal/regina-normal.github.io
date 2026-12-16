@@ -1,0 +1,27 @@
+var structregina_1_1FacetSpec =
+[
+    [ "FacetSpec", "structregina_1_1FacetSpec.html#acbe0fc7bef712f6fd57a28d00c8946a8", null ],
+    [ "FacetSpec", "structregina_1_1FacetSpec.html#ac7e975c9df6feba097fe9d4578066955", null ],
+    [ "FacetSpec", "structregina_1_1FacetSpec.html#a8d7af8dcff95510cb4056ecf0739ce1d", null ],
+    [ "hash", "structregina_1_1FacetSpec.html#a2c51197dbd112bb60b7893cc51a09003", null ],
+    [ "isBeforeStart", "structregina_1_1FacetSpec.html#a0dfea3bd00362397fd98e653176f93e7", null ],
+    [ "isBoundary", "structregina_1_1FacetSpec.html#a244613946633cf577474b1e45770ea6f", null ],
+    [ "isPastEnd", "structregina_1_1FacetSpec.html#a2571876911ca26faac4ff49deecc6124", null ],
+    [ "operator++", "structregina_1_1FacetSpec.html#a31f273d547f89607161e4c81f7f24285", null ],
+    [ "operator++", "structregina_1_1FacetSpec.html#aa760140e409376ad566a3f4d9bbe81f3", null ],
+    [ "operator--", "structregina_1_1FacetSpec.html#a20f1c77a84b8b48af275bcb0ff71e43e", null ],
+    [ "operator--", "structregina_1_1FacetSpec.html#ac89497942b971295487d9fbea34d00a8", null ],
+    [ "operator<=>", "structregina_1_1FacetSpec.html#a5098c80ce55f39a0b6f778eaf338e37e", null ],
+    [ "operator=", "structregina_1_1FacetSpec.html#a0a7aa2cc1dae84954b6f3f4911286fa8", null ],
+    [ "operator==", "structregina_1_1FacetSpec.html#a290b0a402e29d3741cb896591be7ec47", null ],
+    [ "setBeforeStart", "structregina_1_1FacetSpec.html#aba608febc9ddd027fdee60263d6e0fd7", null ],
+    [ "setBoundary", "structregina_1_1FacetSpec.html#abdee9b2ab64fe103b14a39c1121d42d1", null ],
+    [ "setFirst", "structregina_1_1FacetSpec.html#a7522019a8d2e68925a1d883e6889503e", null ],
+    [ "setPastEnd", "structregina_1_1FacetSpec.html#aa7c88600094adef6eb836286465750ea", null ],
+    [ "tightDecode", "structregina_1_1FacetSpec.html#a0a1a9e1a488e6d979dbe053aebd595f1", null ],
+    [ "tightDecoding", "structregina_1_1FacetSpec.html#a89098c7baa3ee0c85febe15d779fbc9c", null ],
+    [ "tightEncode", "structregina_1_1FacetSpec.html#acd471fe2d949f828f458d41a2dbc3d35", null ],
+    [ "tightEncoding", "structregina_1_1FacetSpec.html#a8ea94b16da6b000a1e3623208e0e6d2d", null ],
+    [ "facet", "structregina_1_1FacetSpec.html#a5a68d576c23c475c65a9a4b2aef7ff95", null ],
+    [ "simp", "structregina_1_1FacetSpec.html#a222da77f26f79f1dbc57fcfc7eef8178", null ]
+];

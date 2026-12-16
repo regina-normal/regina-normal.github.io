@@ -1,0 +1,27 @@
+var classregina_1_1LPMatrix =
+[
+    [ "LPMatrix", "classregina_1_1LPMatrix.html#abc147112c87842fa3f81f983b1a74fae", null ],
+    [ "LPMatrix", "classregina_1_1LPMatrix.html#aae21a0adb49c6d959bf6935f7348a300", null ],
+    [ "LPMatrix", "classregina_1_1LPMatrix.html#ad7c45064e7da7df3b5eff61b6c2d9a5a", null ],
+    [ "~LPMatrix", "classregina_1_1LPMatrix.html#a7ac4b64820129111953fb8fd76ccbed2", null ],
+    [ "columns", "classregina_1_1LPMatrix.html#a26f008992aaf4c649c680aeaeb899ebc", null ],
+    [ "combRow", "classregina_1_1LPMatrix.html#a84387e1b47bbc534fbd8ed6229c3a665", null ],
+    [ "combRowAndNorm", "classregina_1_1LPMatrix.html#a1d16a64ef4429d33544af595b0629fd8", null ],
+    [ "detail", "classregina_1_1LPMatrix.html#ac2e81e576b58c7d8f52c252c4eb19cda", null ],
+    [ "entry", "classregina_1_1LPMatrix.html#a7fcefbba0896631b9cef3e3be3cb579f", null ],
+    [ "entry", "classregina_1_1LPMatrix.html#ae1d62a45b951af2f713faffac4e2e07a", null ],
+    [ "initClone", "classregina_1_1LPMatrix.html#ad6806f38ae07678edd93b44219943a70", null ],
+    [ "initIdentity", "classregina_1_1LPMatrix.html#a16ba82c7da526509407ed17c31d01588", null ],
+    [ "negateRow", "classregina_1_1LPMatrix.html#a055a02d45906a781ccc4f9e187aed400", null ],
+    [ "operator=", "classregina_1_1LPMatrix.html#a03360971a5eb8c8b3deaf63d1c2400fa", null ],
+    [ "operator==", "classregina_1_1LPMatrix.html#ad6fcc5cb2578243e7f774a0bdcb3a650", null ],
+    [ "reserve", "classregina_1_1LPMatrix.html#a2e9a7589b30be8e49e9a72e0bf8746ce", null ],
+    [ "rows", "classregina_1_1LPMatrix.html#a02a8cd9f83b122b414ddfcdd64894261", null ],
+    [ "set", "classregina_1_1LPMatrix.html#a2aad02e0f0cada1b9c094531c617a6de", null ],
+    [ "str", "classregina_1_1LPMatrix.html#a2212a7a96adf2538ea875d49a98d99ad", null ],
+    [ "swap", "classregina_1_1LPMatrix.html#a38c658781ce8ea1daa51222d9e63c9d9", null ],
+    [ "swapRows", "classregina_1_1LPMatrix.html#a1ac8750ea73b90dd75a883c0f64568e6", null ],
+    [ "utf8", "classregina_1_1LPMatrix.html#ae34f42ab7aca350cf7b1dd6f2240a7f2", null ],
+    [ "writeTextLong", "classregina_1_1LPMatrix.html#a0d731b06bc784eb992c8b78f8a8b3a1e", null ],
+    [ "writeTextShort", "classregina_1_1LPMatrix.html#a88c25ff753b95ce359dd702c757e5276", null ]
+];

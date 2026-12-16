@@ -1,0 +1,26 @@
+var dir_30026c97440a023881610365dcda6ea2 =
+[
+    [ "spec", "dir_01565894a37d1c22e0474e03348be7a6.html", "dir_01565894a37d1c22e0474e03348be7a6" ],
+    [ "3d.h", "3d_8h.html", "3d_8h" ],
+    [ "arrow.h", "arrow_8h.html", "arrow_8h" ],
+    [ "binom.h", "binom_8h.html", "binom_8h" ],
+    [ "cyclotomic.h", "cyclotomic_8h.html", "cyclotomic_8h" ],
+    [ "forward.h", "maths_2forward_8h.html", "maths_2forward_8h" ],
+    [ "integer.h", "integer_8h.html", "integer_8h" ],
+    [ "interval.h", "interval_8h.html", "interval_8h" ],
+    [ "laurent.h", "laurent_8h.html", "laurent_8h" ],
+    [ "laurent2.h", "laurent2_8h.html", null ],
+    [ "matrix.h", "matrix_8h.html", "matrix_8h" ],
+    [ "matrix2.h", "matrix2_8h.html", "matrix2_8h" ],
+    [ "matrixops.h", "matrixops_8h.html", null ],
+    [ "numbertheory.h", "numbertheory_8h.html", "numbertheory_8h" ],
+    [ "perm.h", "perm_8h.html", "perm_8h" ],
+    [ "permgroup.h", "permgroup_8h.html", "permgroup_8h" ],
+    [ "permsn.h", "permsn_8h.html", "permsn_8h" ],
+    [ "polynomial.h", "polynomial_8h.html", "polynomial_8h" ],
+    [ "polyops.h", "polyops_8h.html", "polyops_8h" ],
+    [ "primes.h", "primes_8h.html", null ],
+    [ "rational.h", "rational_8h.html", "rational_8h" ],
+    [ "ring.h", "ring_8h.html", null ],
+    [ "vector.h", "vector_8h.html", "vector_8h" ]
+];
