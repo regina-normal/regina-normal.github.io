@@ -54,10 +54,17 @@ Updated data: 31 May 2018></h4-->
 </table>
 </center>
 
+<div class="preblock" align="center"><p>
+Regina is written with love and care by human hands.
+<br>
+Regina <b>does not contain AI-generated code</b>,
+and at present is not accepting such code from contributors.
+</p></div>
+
 <h2><a name="news">News</a></h2>
 
 <p class="header">
-<b>18 December 2026:</b>
+<b>17 December 2026:</b>
 Regina 8.0 is out!
 There are a <i>lot</i> of changes under the hood, plus many new features.
 <a href="#new">Read all about what's new</a> here!
@@ -152,7 +159,6 @@ The following downloads are available:
     <tr><td><a href="#windows">Windows</a></td></tr>
     <tr><td><a href="#linux">GNU/Linux</a></td></tr>
     <tr><td><a href="#sage">PyPI&nbsp;/&nbsp;SageMath</a></td></tr>
-    <tr><td><a href="#ios">iPad</a></td></tr>
     <tr><td><a href="#source">Source code</a></td></tr>
     </tbody></table>
 </td></tr>
@@ -171,17 +177,15 @@ see if your problem is discussed there.  You also most welcome
 to <a href="#contact">contact us</a> for help.
 
 <a name="macos"><h4 class="divide">Mac</h4></a>
-
-Regina runs natively on both Intel and Apple Silicon machines.
-It ships with its own copy of Python&nbsp;3, which is bundled inside
-Regina's macOS app.
 <p>
 You can download Regina either from this website, or via the App Store
 (for free of course).
+<p>
 Not sure which?  Start with the App Store version (but read below).
 <p>
 <blockquote><table cellspacing=0 border=0 align=center class="data"><tbody>
 <tr><th class="first" colspan=2>macOS version</th>
+    <th>Architectures</th>
     <th>Website download</th>
     <th>App Store</th></tr>
 <tr><td class="firstjoin">Golden Gate (27)<br>
@@ -189,11 +193,21 @@ Not sure which?  Start with the App Store version (but read below).
     Sequoia (15)
     </td>
     <td><img srcset="osicons/os_macosx.png 1x, osicons/os_macosx@2x.png 2x" src="osicons/os_macosx.png" border=0 hspace=5></td>
+    <td>Apple Silicon<br>Intel</td>
     <td align="center"><a href="https://github.com/regina-normal/regina/releases/download/regina-8.0/Regina-8.0_py39.dmg">Download&nbsp;here</a></td>
     <td><a href="https://itunes.apple.com/us/app/regina-for-3-manifolds/id1160053348?mt=8"><img src="ios/Download_on_the_Mac_App_Store_Badge_US-UK_RGB_wht_092917.svg" alt="Download on the Mac App Store" border=0 hspace=10 vspace=10/></a></td>
     </tr>
 </tbody></table>
 </blockquote>
+
+<div class="warning"><p>
+<b>Note:</b>
+The App Store version is currently under review with Apple (17 December 2026).
+It should be live on the App Store within the next few days.
+</p></div>
+
+<p class="header">
+<b>Regarding the App Store version:</b>
 <p>
 There are some minor differences between the website and App Store versions.
 The App Store version:
@@ -232,7 +246,7 @@ Regina on Windows uses a standard point-and-click installer.
 <p>
 Regina <b>only supports 64-bit Windows</b>,
 and <b>only on Intel/AMD64 chipsets</b> (i.e., the <tt>x64</tt> architecture).
-Most modern Windows installations are of this type,
+Most Windows installations are of this type,
 and this is almost certainly the version that you want.
 <p>
 If your machine has an ARM64 chipset (e.g., you have a Mac with
@@ -407,12 +421,8 @@ Of course, whilst the packages are written to work with any modern version
 of SageMath, your experiences might vary (particular with an older SageMath
 and/or operating system).  Follow the instructions link above for details.
 
-<a name="ios"><h4 class="divide">iPad</h4></a>
+<!--a name="ios"><h4 class="divide">iPad</h4></a>
 
-The iPad app is currently in hiatus.  It has not been updated since before the
-pandemic began, and there is a lot of rewriting to do.
-Hopefully Ben will have time to do this some time during 2027.
-<!--
 The iPad app offers most of Regina's functionality (<b>now including
 Python scripting!</b>), but not all.  For
 example, the iPad version does not support some of the more exotic

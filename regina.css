@@ -15,7 +15,12 @@ p.return {
   border-style: solid;
 }
 
-p.header b {
+div.preblock p {
+  margin: 2em 0px 0px 0px;
+  padding: 5px 0px 5px 0px;
+}
+
+p.header b, div.preblock b {
   font-weight: bold;
   color: #3D3F53;
 }
